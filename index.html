@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" href="image/favicon.png">
   <link rel="apple-touch-icon" href="image/favicon.png">
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/site.css?v=6">
+  <link rel="stylesheet" href="css/site.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -150,15 +150,32 @@
       <li><a href="https://meantime.tahabilder.com/"><img src="image/demos/meantime.webp?v=2" width="800" height="500" loading="lazy" decoding="async" alt="Screenshot of Meantime"><span class="demo-name">Meantime</span><span class="demo-line">Research papers as podcast episodes</span></a></li>
     </ul>
 
+    <div class="finder" role="search">
+      <label for="proj-q" class="visually-hidden">Search projects</label>
+      <input id="proj-q" type="search" placeholder="Search projects: LLM, Solidity, Rust…" autocomplete="off" spellcheck="false">
+      <div class="chips" aria-label="Filter by topic">
+        <button type="button" data-q="llm">LLM</button>
+        <button type="button" data-q="agent">AI agents</button>
+        <button type="button" data-q="rag">RAG</button>
+        <button type="button" data-q="smart contract">Smart contracts</button>
+        <button type="button" data-q="security">Security</button>
+        <button type="button" data-q="zero knowledge">Zero-knowledge</button>
+        <button type="button" data-q="defi">DeFi</button>
+        <button type="button" data-q="rust">Rust</button>
+        <button type="button" data-q="network">Network</button>
+      </div>
+      <p class="finder-status" aria-live="polite"></p>
+    </div>
+
     <div class="track">
       <h3 class="track-title">AI agents and AI software</h3>
       <p>Agents and LLM tools built end to end: retrieval, tool use, evaluation, and a real deployment.</p>
       <ul class="work">
-        <li><div><h4>AuditAgent</h4><p>Paste a Solidity contract and get a findings report. Slither and Mythril run first, then an LLM explains each finding in plain language and suggests a fix.</p><p class="stack">Slither · Mythril · LangChain · local LLM (qwen2.5) · Web3.py</p></div><div class="go"><a class="live" href="https://auditagent.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/AuditAgent">Code</a><a href="github-projects/audit-agent.html">Overview</a></div></li>
-        <li><div><h4>Research Pilot</h4><p>An agent for literature work: it searches arXiv and Semantic Scholar, pulls and indexes the PDFs, and drafts a review with citations.</p><p class="stack">RAG · LangChain · sentence-transformers · vector DB · GPU embeddings</p></div><div class="go"><a class="live" href="https://research-pilot.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Research-pilot">Code</a><a href="github-projects/research-pilot.html">Overview</a></div></li>
-        <li><div><h4>DocuMind</h4><p>Ask questions about your own documents. It extracts, embeds and retrieves the relevant passages before the model answers.</p><p class="stack">FastAPI · RAG · nomic-embed · Llama 3.1</p></div><div class="go"><a class="live" href="https://documind.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/DocuMind">Code</a><a href="github-projects/documind.html">Overview</a></div></li>
-        <li><div><h4>PDFRedact</h4><p>Finds personal information in a PDF, lets you review every hit, then removes it for real rather than drawing black boxes over text that is still there. Names and addresses are found by a local LLM, so documents never leave the server.</p><p class="stack">FastAPI · PyMuPDF · qwen2.5 on a local GPU</p></div><div class="go"><a class="live" href="https://pdfredact.tahabilder.com/">Live</a></div></li>
-        <li><div><h4>Meantime</h4><p>Turns a research paper into a two-host podcast episode: a model writes the script, text-to-speech performs it.</p><p class="stack">FastAPI · Gemma 3 · Piper TTS</p></div><div class="go"><a class="live" href="https://meantime.tahabilder.com/">Live</a></div></li>
+        <li data-tags="llm ai agent security audit blockchain smart contract solidity "><div><h4>AuditAgent</h4><p>Paste a Solidity contract and get a findings report. Slither and Mythril run first, then an LLM explains each finding in plain language and suggests a fix.</p><p class="stack">Slither · Mythril · LangChain · local LLM (qwen2.5) · Web3.py</p></div><div class="go"><a class="live" href="https://auditagent.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/AuditAgent">Code</a><a href="github-projects/audit-agent.html">Overview</a></div></li>
+        <li data-tags="llm ai agent rag research"><div><h4>Research Pilot</h4><p>An agent for literature work: it searches arXiv and Semantic Scholar, pulls and indexes the PDFs, and drafts a review with citations.</p><p class="stack">RAG · LangChain · sentence-transformers · vector DB · GPU embeddings</p></div><div class="go"><a class="live" href="https://research-pilot.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Research-pilot">Code</a><a href="github-projects/research-pilot.html">Overview</a></div></li>
+        <li data-tags="llm ai rag documents"><div><h4>DocuMind</h4><p>Ask questions about your own documents. It extracts, embeds and retrieves the relevant passages before the model answers.</p><p class="stack">FastAPI · RAG · nomic-embed · Llama 3.1</p></div><div class="go"><a class="live" href="https://documind.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/DocuMind">Code</a><a href="github-projects/documind.html">Overview</a></div></li>
+        <li data-tags="llm ai privacy security"><div><h4>PDFRedact</h4><p>Finds personal information in a PDF, lets you review every hit, then removes it for real rather than drawing black boxes over text that is still there. Names and addresses are found by a local LLM, so documents never leave the server.</p><p class="stack">FastAPI · PyMuPDF · qwen2.5 on a local GPU</p></div><div class="go"><a class="live" href="https://pdfredact.tahabilder.com/">Live</a></div></li>
+        <li data-tags="llm ai tts audio podcast"><div><h4>Meantime</h4><p>Turns a research paper into a two-host podcast episode: a model writes the script, text-to-speech performs it.</p><p class="stack">FastAPI · Gemma 3 · Piper TTS</p></div><div class="go"><a class="live" href="https://meantime.tahabilder.com/">Live</a></div></li>
       </ul>
     </div>
 
@@ -166,14 +183,14 @@
       <h3 class="track-title">Smart contract and blockchain security</h3>
       <p>Finding vulnerabilities, measuring the tools that claim to find them, and building contracts that hold up.</p>
       <ul class="work">
-        <li><div><h4>ActorAI</h4><p>Human-in-the-loop, multi-agent auditing. Slither runs first, specialist LLM agents (reentrancy, overflow, access control, logic bugs) review the code, and a person signs off. Output: an audit report with severity ratings, generated Foundry fuzz tests, and fix suggestions.</p><p class="stack">LangChain · GPT-4 · Slither · Foundry · Python</p></div><div class="go"><a href="https://github.com/atahabilder1/Actor">Code</a><a href="github-projects/actor.html">Overview</a></div></li>
-        <li><div><h4>Triton</h4><p>Vulnerability detection from three views of a contract at once: static (Slither and a program dependence graph), dynamic (Mythril) and semantic (CodeBERT), fused with graph attention and LSTM layers. Covers eight vulnerability types.</p><p class="stack">PyTorch · GAT · LSTM · CodeBERT · Slither · Mythril</p></div><div class="go"><a href="https://github.com/atahabilder1/Triton">Code</a><a href="github-projects/triton.html">Overview</a></div></li>
-        <li><div><h4>HackTheDeFi</h4><p>A hacking range for a graduate smart contract security course. Students attack deliberately vulnerable contracts on a private chain, each against their own vault, with an in-browser exploit lab and a leaderboard.</p><p class="stack">Solidity · Foundry / Anvil · React · Node.js · RPC gateway</p></div><div class="go"><a class="live" href="https://hackthedefi.tahabilder.com/">Live</a></div></li>
-        <li><div><h4>Audit Tools Evaluation</h4><p>A benchmark of how often Slither, Mythril, and Oyente catch known bugs, and how often they cry wolf.</p><p class="stack">Benchmarking · false-positive analysis</p></div><div class="go"><a href="https://github.com/atahabilder1/SmartContractAuditToolsEvaluation">Code</a><a href="github-projects/smart-contract-audit-tools.html">Overview</a></div></li>
-        <li><div><h4>Fortuna Lottery</h4><p>A provably fair lottery: Chainlink VRF picks the winner, and Circom zero-knowledge circuits add privacy for players.</p><p class="stack">Solidity · Foundry · Circom · Groth16 · Next.js · NestJS</p></div><div class="go"><a class="live" href="https://fortuna-lottery.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Fortuna-lottery">Code</a><a href="github-projects/fortuna-lottery.html">Overview</a></div></li>
-        <li><div><h4>Royaltify</h4><p>An NFT marketplace with on-chain royalties (ERC-721 + EIP-2981) and pull payments.</p><p class="stack">Solidity · Foundry · OpenZeppelin</p></div><div class="go"><a class="live" href="https://royaltify.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Royaltify">Code</a><a href="github-projects/royaltify.html">Overview</a></div></li>
-        <li><div><h4>DeSwift</h4><p>Interbank lending on Solana, modelled on SWIFT and the Fed Funds market.</p><p class="stack">Rust · Anchor · Axum · PostgreSQL · React</p></div><div class="go"><a class="live" href="https://deswift.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/DeSwift">Code</a><a href="github-projects/deswift.html">Overview</a></div></li>
-        <li><div><h4>Trinity Wallet</h4><p>An Ethereum wallet for desktop and mobile with encrypted key storage and stealth addresses (EIP-5564).</p><p class="stack">ethers.js · BIP-39/44 · AES-256 · React Native · Electron</p></div><div class="go"><a class="live" href="https://trinity-wallet.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Trinity-wallet">Code</a><a href="github-projects/trinity-wallet.html">Overview</a></div></li>
+        <li data-tags="llm ai agent multi-agent security audit blockchain smart contract solidity "><div><h4>ActorAI</h4><p>Human-in-the-loop, multi-agent auditing. Slither runs first, specialist LLM agents (reentrancy, overflow, access control, logic bugs) review the code, and a person signs off. Output: an audit report with severity ratings, generated Foundry fuzz tests, and fix suggestions.</p><p class="stack">LangChain · GPT-4 · Slither · Foundry · Python</p></div><div class="go"><a href="https://github.com/atahabilder1/Actor">Code</a><a href="github-projects/actor.html">Overview</a></div></li>
+        <li data-tags="ai ml deep learning security audit blockchain smart contract solidity "><div><h4>Triton</h4><p>Vulnerability detection from three views of a contract at once: static (Slither and a program dependence graph), dynamic (Mythril) and semantic (CodeBERT), fused with graph attention and LSTM layers. Covers eight vulnerability types.</p><p class="stack">PyTorch · GAT · LSTM · CodeBERT · Slither · Mythril</p></div><div class="go"><a href="https://github.com/atahabilder1/Triton">Code</a><a href="github-projects/triton.html">Overview</a></div></li>
+        <li data-tags="security ctf defi education blockchain smart contract solidity "><div><h4>HackTheDeFi</h4><p>A hacking range for a graduate smart contract security course. Students attack deliberately vulnerable contracts on a private chain, each against their own vault, with an in-browser exploit lab and a leaderboard.</p><p class="stack">Solidity · Foundry / Anvil · React · Node.js · RPC gateway</p></div><div class="go"><a class="live" href="https://hackthedefi.tahabilder.com/">Live</a></div></li>
+        <li data-tags="security audit benchmark blockchain smart contract solidity "><div><h4>Audit Tools Evaluation</h4><p>A benchmark of how often Slither, Mythril, and Oyente catch known bugs, and how often they cry wolf.</p><p class="stack">Benchmarking · false-positive analysis</p></div><div class="go"><a href="https://github.com/atahabilder1/SmartContractAuditToolsEvaluation">Code</a><a href="github-projects/smart-contract-audit-tools.html">Overview</a></div></li>
+        <li data-tags="zero-knowledge zk blockchain smart contract solidity "><div><h4>Fortuna Lottery</h4><p>A provably fair lottery: Chainlink VRF picks the winner, and Circom zero-knowledge circuits add privacy for players.</p><p class="stack">Solidity · Foundry · Circom · Groth16 · Next.js · NestJS</p></div><div class="go"><a class="live" href="https://fortuna-lottery.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Fortuna-lottery">Code</a><a href="github-projects/fortuna-lottery.html">Overview</a></div></li>
+        <li data-tags="nft blockchain smart contract solidity "><div><h4>Royaltify</h4><p>An NFT marketplace with on-chain royalties (ERC-721 + EIP-2981) and pull payments.</p><p class="stack">Solidity · Foundry · OpenZeppelin</p></div><div class="go"><a class="live" href="https://royaltify.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Royaltify">Code</a><a href="github-projects/royaltify.html">Overview</a></div></li>
+        <li data-tags="blockchain defi solana rust"><div><h4>DeSwift</h4><p>Interbank lending on Solana, modelled on SWIFT and the Fed Funds market.</p><p class="stack">Rust · Anchor · Axum · PostgreSQL · React</p></div><div class="go"><a class="live" href="https://deswift.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/DeSwift">Code</a><a href="github-projects/deswift.html">Overview</a></div></li>
+        <li data-tags="blockchain wallet cryptography security"><div><h4>Trinity Wallet</h4><p>An Ethereum wallet for desktop and mobile with encrypted key storage and stealth addresses (EIP-5564).</p><p class="stack">ethers.js · BIP-39/44 · AES-256 · React Native · Electron</p></div><div class="go"><a class="live" href="https://trinity-wallet.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Trinity-wallet">Code</a><a href="github-projects/trinity-wallet.html">Overview</a></div></li>
       </ul>
     </div>
 
@@ -181,22 +198,22 @@
       <h3 class="track-title">Network and systems security</h3>
       <p>Where my electrical engineering background shows: protocols, routing, and proofs about computation.</p>
       <ul class="work">
-        <li><div><h4>BGP-Sentry</h4><p>Blockchain-backed logging for BGP announcements with a reputation-based consensus, aimed at catching route hijacks.</p><p class="stack">Python · RPKI · P2P · consensus · NetworkX</p></div><div class="go"><a href="https://github.com/atahabilder1/BGP-Sentry">Code</a><a href="github-projects/bgp-sentry.html">Overview</a></div></li>
-        <li><div><h4>CryptoHound</h4><p>Detects wash trading and laundering patterns on NEAR, and proves each detection with a zero-knowledge proof so others can verify it.</p><p class="stack">Rust · risc0 zkVM · React</p></div><div class="go"><a class="live" href="https://cryptohound.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/CryptoHound">Code</a><a href="github-projects/cryptohound.html">Overview</a></div></li>
-        <li><div><h4>EnclaveML</h4><p>Distributed ML inference in Rust: work is split across GPU nodes and each result comes with a zero-knowledge proof the aggregator verifies.</p><p class="stack">Rust · Burn · gRPC · CUDA / Metal</p></div><div class="go"><a href="https://github.com/atahabilder1/EnclaveML">Code</a><a href="github-projects/enclaveml.html">Overview</a></div></li>
+        <li data-tags="network routing security blockchain"><div><h4>BGP-Sentry</h4><p>Blockchain-backed logging for BGP announcements with a reputation-based consensus, aimed at catching route hijacks.</p><p class="stack">Python · RPKI · P2P · consensus · NetworkX</p></div><div class="go"><a href="https://github.com/atahabilder1/BGP-Sentry">Code</a><a href="github-projects/bgp-sentry.html">Overview</a></div></li>
+        <li data-tags="blockchain security zero-knowledge zk rust"><div><h4>CryptoHound</h4><p>Detects wash trading and laundering patterns on NEAR, and proves each detection with a zero-knowledge proof so others can verify it.</p><p class="stack">Rust · risc0 zkVM · React</p></div><div class="go"><a class="live" href="https://cryptohound.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/CryptoHound">Code</a><a href="github-projects/cryptohound.html">Overview</a></div></li>
+        <li data-tags="ai ml zero-knowledge zk rust distributed"><div><h4>EnclaveML</h4><p>Distributed ML inference in Rust: work is split across GPU nodes and each result comes with a zero-knowledge proof the aggregator verifies.</p><p class="stack">Rust · Burn · gRPC · CUDA / Metal</p></div><div class="go"><a href="https://github.com/atahabilder1/EnclaveML">Code</a><a href="github-projects/enclaveml.html">Overview</a></div></li>
       </ul>
     </div>
 
     <div class="more">
       <h3 class="track-title">More projects</h3>
       <ul class="more-list">
-        <li><a href="github-projects/4naly3er.html">4naly3er</a><span>Enhanced static analysis for vulnerabilities</span><em>Security</em></li>
-        <li><a href="github-projects/awesome-smart-contract.html">Awesome Smart Contract Security</a><span>Curated knowledge base for blockchain security</span><em>Security</em></li>
-        <li><a href="github-projects/flashx.html">FlashX</a><span>Flash loan simulation on Aave V3</span><em>DeFi</em></li>
-        <li><a href="github-projects/yield-lock.html">YieldLock</a><span>ERC-20 staking system with rewards for long-term holders</span><em>DeFi</em></li>
-        <li><a href="github-projects/depegscope.html">DepegScope</a><span>Stablecoin depeg contagion analysis framework</span><em>DeFi risk</em></li>
-        <li><a href="github-projects/quic-protocol.html">QUIC Protocol Tutorial</a><span>Educational simulation for connection migration</span><em>Networking</em></li>
-        <li><a href="github-projects/resumebuilder.html">ResumeBuilder</a><span>LLM-powered resume assistant generating tailored cover letters and professional PDFs</span><em>AI agent</em></li>
+        <li data-tags="security audit static analysis blockchain smart contract solidity "><a href="github-projects/4naly3er.html">4naly3er</a><span>Enhanced static analysis for vulnerabilities</span><em>Security</em></li>
+        <li data-tags="security blockchain smart contract solidity "><a href="github-projects/awesome-smart-contract.html">Awesome Smart Contract Security</a><span>Curated knowledge base for blockchain security</span><em>Security</em></li>
+        <li data-tags="defi blockchain smart contract solidity "><a href="github-projects/flashx.html">FlashX</a><span>Flash loan simulation on Aave V3</span><em>DeFi</em></li>
+        <li data-tags="defi blockchain smart contract solidity "><a href="github-projects/yield-lock.html">YieldLock</a><span>ERC-20 staking system with rewards for long-term holders</span><em>DeFi</em></li>
+        <li data-tags="defi blockchain data analysis"><a href="github-projects/depegscope.html">DepegScope</a><span>Stablecoin depeg contagion analysis framework</span><em>DeFi risk</em></li>
+        <li data-tags="network protocol"><a href="github-projects/quic-protocol.html">QUIC Protocol Tutorial</a><span>Educational simulation for connection migration</span><em>Networking</em></li>
+        <li data-tags="llm ai agent"><a href="github-projects/resumebuilder.html">ResumeBuilder</a><span>LLM-powered resume assistant generating tailored cover letters and professional PDFs</span><em>AI agent</em></li>
       </ul>
       <p class="more-link"><a href="https://github.com/atahabilder1?tab=repositories">All repositories on GitHub</a></p>
     </div>
@@ -363,6 +380,45 @@
     links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
   }
 
+
+  // Project search: filters the work tracks and "More projects" by keyword.
+  var q = document.getElementById('proj-q');
+  if (q) {
+    var items = Array.prototype.slice.call(document.querySelectorAll('#work .work > li, #work .more-list > li'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('#work .track, #work .more'));
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.finder .chips button'));
+    var finderStatus = document.querySelector('.finder-status');
+    var norm = function (t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9+#]+/g, ' ') + ' '; };
+    items.forEach(function (li) { li._hay = norm((li.getAttribute('data-tags') || '') + ' ' + li.textContent); });
+    var apply = function (fromUrl) {
+      var raw = q.value.trim(), terms = norm(raw).trim().split(' ').filter(Boolean), shown = 0;
+      items.forEach(function (li) {
+        var hit = terms.every(function (t) { return li._hay.indexOf(' ' + t) !== -1; });
+        li.hidden = !hit; if (hit) shown++;
+      });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', norm(c.getAttribute('data-q')) === norm(raw) && raw ? 'true' : 'false'); });
+      finderStatus.innerHTML = '';
+      if (terms.length) {
+        finderStatus.textContent = shown ? shown + (shown === 1 ? ' project matches' : ' projects match') + ' \u201c' + raw + '\u201d. ' : 'No projects match \u201c' + raw + '\u201d. ';
+        var clear = document.createElement('button'); clear.type = 'button'; clear.textContent = 'Show all';
+        clear.addEventListener('click', function () { q.value = ''; apply(); q.focus(); });
+        finderStatus.appendChild(clear);
+      }
+      if (!fromUrl && window.history.replaceState) {
+        var u = new URL(window.location.href);
+        if (raw) u.searchParams.set('q', raw); else u.searchParams.delete('q');
+        window.history.replaceState(null, '', u);
+      }
+    };
+    q.addEventListener('input', function () { apply(); });
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () { q.value = c.getAttribute('aria-pressed') === 'true' ? '' : c.getAttribute('data-q'); apply(); });
+    });
+    var initial = new URLSearchParams(window.location.search).get('q');
+    if (initial) { q.value = initial; apply(true); }
+    else chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+  }
 
   // Audit console: scan, flag, report, fix. Plays once; Replay runs it again.
   var audit = document.querySelector('.audit');
