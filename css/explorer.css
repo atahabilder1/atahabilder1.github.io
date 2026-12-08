@@ -428,3 +428,7 @@ main.wrap { padding-top: 32px; padding-bottom: 16px; }
   .overview { grid-template-columns: 96px minmax(0, 1fr); }
   .overview dl div { grid-template-columns: 5.5rem minmax(0, 1fr); font-size: 0.8125rem; }
 }
+
+/* Side-by-side sections: both boxes end on the same line. */
+.pair > *, .split > * { display: flex; flex-direction: column; }
+.pair > * > :last-child, .split > * > :last-child { flex: 1 1 auto; }
