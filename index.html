@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" href="image/favicon.png">
   <link rel="apple-touch-icon" href="image/favicon.png">
   <link rel="preload" href="assets/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/explorer.css?v=4">
+  <link rel="stylesheet" href="css/explorer.css?v=9">
 
   <script type="application/ld+json">
   {
@@ -502,6 +502,15 @@
     var finderStatus = document.querySelector('.finder-status');
     var norm = function (t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9+#]+/g, ' ') + ' '; };
     items.forEach(function (li) { li._hay = norm((li.getAttribute('data-tags') || '') + ' ' + li.textContent); });
+    // Two-column grids: when a group shows an odd number of cards, the last one spans the row.
+    var balance = function () {
+      document.querySelectorAll('#work .work, #work .more-list').forEach(function (ul) {
+        var vis = ul.querySelectorAll(':scope > li:not([hidden])');
+        ul.querySelectorAll(':scope > li').forEach(function (li) { li.classList.remove('span-all'); });
+        if (vis.length % 2) vis[vis.length - 1].classList.add('span-all');
+      });
+    };
+    balance();
     var apply = function (fromUrl) {
       var raw = q.value.trim(), terms = norm(raw).trim().split(' ').filter(Boolean), shown = 0;
       items.forEach(function (li) {
@@ -509,6 +518,7 @@
         li.hidden = !hit; if (hit) shown++;
       });
       groups.forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
+      balance();
       if (workStatus) workStatus.innerHTML = terms.length ? shown + ' of ' + total + ' projects match <b></b> · <button type="button" class="clear-q">Show all</button>' : total + ' projects · <span class="live-key">Live</span> runs now on my server';
       if (workStatus && terms.length) { workStatus.querySelector('b').textContent = raw; workStatus.querySelector('.clear-q').addEventListener('click', function () { q.value = ''; apply(); }); }
       chips.forEach(function (c) { c.setAttribute('aria-pressed', norm(c.getAttribute('data-q')) === norm(raw) && raw ? 'true' : 'false'); });
