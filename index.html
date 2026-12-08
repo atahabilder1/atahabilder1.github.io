@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" href="image/favicon.png">
   <link rel="apple-touch-icon" href="image/favicon.png">
   <link rel="preload" href="assets/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/explorer.css?v=1">
+  <link rel="stylesheet" href="css/explorer.css?v=3">
 
   <script type="application/ld+json">
   {
@@ -108,11 +108,8 @@
       </div>
     </div>
     <aside class="overview" aria-label="Overview">
-      <img class="avatar" src="image/anik_photo.jpg" width="800" height="800" alt="Portrait of Anik Tahabilder">
+      <div class="avatar-frame"><img class="avatar" src="image/anik_photo.jpg" width="800" height="800" alt="Portrait of Anik Tahabilder"><span class="scan" aria-hidden="true"></span></div>
       <dl>
-        <div><dt>Live demos</dt><dd><a href="#work">11</a></dd></div>
-        <div><dt>Projects</dt><dd><a href="#work">23</a></dd></div>
-        <div><dt>Papers</dt><dd><a href="#publications">32</a></dd></div>
         <div><dt>Position</dt><dd>PhD candidate, Wayne State</dd></div>
         <div><dt>Lab</dt><dd>Big Data Research Lab</dd></div>
       </dl>
@@ -421,9 +418,21 @@
       var r = bg.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
       W = r.width; H = r.height; bg.width = W * d; bg.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0);
       var n = Math.round(Math.min(90, Math.max(28, W * H / 9500)));
-      nodes = [];
+      nodes = []; if (typeof txs !== 'undefined') { txs.length = 0; rings.length = 0; }
       for (var i = 0; i < n; i++) nodes.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 0.3, vy: (Math.random() - 0.5) * 0.3, r: Math.random() * 1.4 + 1 });
     };
+    // Transactions hop along links; every few seconds a node "mines" a block and gossips it to its peers.
+    var txs = [], rings = [], lastTx = 0, lastBlock = 0, last = 0;
+    var near = function (a) { var out = []; for (var k = 0; k < nodes.length; k++) { var b = nodes[k]; if (b === a) continue; var dx = a.x - b.x, dy = a.y - b.y; if (dx * dx + dy * dy < LINK * LINK) out.push(b); } return out; };
+    var send = function (a, b, kind, hops) { if (txs.length < 26) txs.push({ a: a, b: b, t: 0, v: kind === 'block' ? 0.0016 : 0.0009 + Math.random() * 0.0005, kind: kind, hops: hops }); };
+    var spawnTx = function () { var a = nodes[(Math.random() * nodes.length) | 0], ns = near(a); if (ns.length) send(a, ns[(Math.random() * ns.length) | 0], 'tx', 2 + ((Math.random() * 3) | 0)); };
+    var mine = function () {
+      var pool = nodes.filter(function (n) { return W < 860 ? (n.y < H * 0.16 || n.y > H * 0.78) : n.x > W * 0.6; });
+      var a = (pool.length ? pool : nodes)[(Math.random() * (pool.length || nodes.length)) | 0];
+      rings.push({ n: a, t: 0 }); a.glow = 1;
+      near(a).forEach(function (b) { send(a, b, 'block', 1); });
+    };
+    var fade = function (x) { return W < 860 ? 1 : (x < W * 0.52 ? 0.45 : 1); };
     var draw = function () {
       cx.clearRect(0, 0, W, H);
       for (var i = 0; i < nodes.length; i++) {
@@ -435,18 +444,44 @@
         var mx = a.x - mouse.x, my = a.y - mouse.y, md = Math.sqrt(mx * mx + my * my);
         if (md < LINK) { cx.strokeStyle = 'rgba(242,169,0,' + (1 - md / LINK) * 0.5 + ')'; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(mouse.x, mouse.y); cx.stroke(); }
         cx.fillStyle = 'rgba(176,198,238,0.9)'; cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, 6.2832); cx.fill();
+        if (a.glow > 0) { var g = a.glow, s = 2.5 + 2.5 * g; cx.fillStyle = 'rgba(255,190,40,' + g * fade(a.x) + ')'; cx.fillRect(a.x - s, a.y - s, s * 2, s * 2); }
+      }
+      for (var r = 0; r < rings.length; r++) {
+        var R = rings[r], rad = 6 + R.t * 90;
+        cx.strokeStyle = 'rgba(255,190,40,' + (1 - R.t) * 0.85 * fade(R.n.x) + ')'; cx.lineWidth = 1.6; cx.beginPath(); cx.arc(R.n.x, R.n.y, rad, 0, 6.2832); cx.stroke();
+      }
+      for (var t = 0; t < txs.length; t++) {
+        var T = txs[t], x = T.a.x + (T.b.x - T.a.x) * T.t, y = T.a.y + (T.b.y - T.a.y) * T.t, f = fade(x);
+        var tx0 = T.a.x + (T.b.x - T.a.x) * Math.max(0, T.t - 0.3), ty0 = T.a.y + (T.b.y - T.a.y) * Math.max(0, T.t - 0.3);
+        var col = T.kind === 'block' ? '255,190,40' : '226,236,255';
+        var gr = cx.createLinearGradient(tx0, ty0, x, y); gr.addColorStop(0, 'rgba(' + col + ',0)'); gr.addColorStop(1, 'rgba(' + col + ',' + 0.95 * f + ')');
+        cx.strokeStyle = gr; cx.lineWidth = 2; cx.beginPath(); cx.moveTo(tx0, ty0); cx.lineTo(x, y); cx.stroke();
+        cx.fillStyle = 'rgba(' + col + ',' + f + ')'; cx.beginPath(); cx.arc(x, y, T.kind === 'block' ? 3 : 2.5, 0, 6.2832); cx.fill();
       }
     };
-    var step = function () {
+    var step = function (now) {
+      var dt = Math.min(64, last ? now - last : 16); last = now;
       for (var i = 0; i < nodes.length; i++) {
-        var a = nodes[i]; a.x += a.vx; a.y += a.vy;
+        var a = nodes[i]; a.x += a.vx * dt / 16; a.y += a.vy * dt / 16;
         if (a.x < 0 || a.x > W) a.vx *= -1;
         if (a.y < 0 || a.y > H) a.vy *= -1;
+        if (a.glow > 0) a.glow = Math.max(0, a.glow - dt / 2400);
       }
+      if (now - lastTx > 480) { lastTx = now; spawnTx(); }
+      if (now - lastBlock > 4200) { lastBlock = now; mine(); }
+      for (var k = txs.length - 1; k >= 0; k--) {
+        var T = txs[k]; T.t += T.v * dt;
+        if (T.t >= 1) {
+          txs.splice(k, 1);
+          if (T.kind === 'block') T.b.glow = Math.max(T.b.glow || 0, 0.45);
+          else if (T.hops > 1) { var ns = near(T.b).filter(function (n) { return n !== T.a; }); if (ns.length) send(T.b, ns[(Math.random() * ns.length) | 0], 'tx', T.hops - 1); }
+        }
+      }
+      for (var r = rings.length - 1; r >= 0; r--) { rings[r].t += dt / 1900; if (rings[r].t >= 1) rings.splice(r, 1); }
       draw(); raf = requestAnimationFrame(step);
     };
     var start = function () { if (!running && !still.matches && !document.hidden) { running = true; raf = requestAnimationFrame(step); } };
-    var stop = function () { running = false; cancelAnimationFrame(raf); };
+    var stop = function () { running = false; last = 0; cancelAnimationFrame(raf); };
     size(); draw();
     var visible = true;
     if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; visible ? start() : stop(); }).observe(bg);
