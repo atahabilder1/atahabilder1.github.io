@@ -1,6 +1,6 @@
 title: Anik Tahabilder
 description: PhD student at Wayne State University - Blockchain, ML, Data Science
-url: "https://atahabilder1.github.io"
+url: "https://tahabilder.com"
 baseurl: ""
 
 # Build settings
@@ -23,3 +23,8 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
+  - README.md

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://atahabilder1.github.io/sitemap.xml
+Sitemap: https://tahabilder.com/sitemap.xml
