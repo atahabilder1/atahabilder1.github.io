@@ -181,6 +181,13 @@ def contribution_link(url):
             f'<span class="sr"> (opens in a new tab)</span><span aria-hidden="true" class="ext">↗</span></a>')
 
 
+def two_rows(items):
+    """Split tags into two lines of about equal text length, so each skill group fills exactly two full rows."""
+    total = sum(len(item) + 3 for item in items)
+    best = min(range(1, len(items)), key=lambda i: abs(sum(len(x) + 3 for x in items[:i]) * 2 - total))
+    return pills(items[:best]).replace('class="tags"', 'class="tags tag-row"', 1) + pills(items[best:]).replace('class="tags"', 'class="tags tag-row"', 1)
+
+
 def project(item, index):
     visual = image(item)
     title = escape(item["name"])
@@ -227,9 +234,9 @@ def news(rows):
 def build():
     sections = ("Research", "Publications", "Projects", "Contributions", "Experience", "Contact")
     nav = ''.join(f'<a href="#{name.lower()}">{name}</a>' for name in sections) + '<a href="/blog/">Blog</a>'
-    downloads = '<a href="documents/anik-tahabilder-security-researcher-resume.pdf" download>Résumé PDF</a><a href="documents/anik-tahabilder-cv.pdf" download>Academic CV PDF</a><a href="cv.html">Full CV page</a>'
+    downloads = '<a href="documents/anik-tahabilder-security-researcher-resume.pdf" download>Résumé PDF</a><a href="cv.html">Full CV page</a>'
     research = ''.join(f'<article class="research-card"><div class="rc-head"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[icon]}</svg><h3>{escape(title)}</h3></div><p>{escape(description)}</p>{pills(tags)}{research_work(title)}</article>' for icon, title, description, tags in data["research"])
-    skills = ''.join(f'<div><dt>{escape(name)}</dt><dd>{pills(value.split(", "))}</dd></div>' for name, value in data["skills"].items())
+    skills = ''.join(f'<div><dt>{escape(name)}</dt><dd>{two_rows(value.split(", "))}</dd></div>' for name, value in data["skills"].items())
     publications = data["publications"]
     filters = options("year", "Year", sorted({item["year"] for item in publications if item["year"]}, reverse=True))
     filters += options("topic", "Topic", sorted({item["topic"] for item in publications}))

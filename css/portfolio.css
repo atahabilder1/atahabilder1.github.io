@@ -373,3 +373,8 @@ h2{font-size:clamp(1.75rem,3vw,2.25rem)}
 .contribution-grid p{margin-bottom:0}
 .card-head .card-btn{margin-left:auto;align-self:center}
 @media(max-width:900px){.expertise .skills{grid-template-columns:1fr}}
+/* technical expertise: two columns; each topic is two full-width rows of tags */
+.expertise .skills dd{display:grid;gap:5px}
+.expertise .tag-row{display:flex;gap:5px;flex-wrap:nowrap}
+.expertise .tag-row li{flex:1 1 auto;text-align:center;white-space:nowrap}
+@media(max-width:640px){.expertise .tag-row{flex-wrap:wrap}.expertise .tag-row li{flex:0 1 auto}}

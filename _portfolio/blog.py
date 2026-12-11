@@ -73,7 +73,7 @@ def page(title, description, canonical, main, theme_button):
     <nav id="site-nav" aria-label="Main navigation">{nav}</nav>
     <div class="nav-actions">
       {theme_button}
-      <details class="downloads"><summary>CV<span class="cv-more"> / Résumé</span></summary><div><a href="/documents/anik-tahabilder-security-researcher-resume.pdf" download>Résumé PDF</a><a href="/documents/anik-tahabilder-cv.pdf" download>Academic CV PDF</a><a href="/cv.html">Full CV page</a></div></details>
+      <details class="downloads"><summary>CV<span class="cv-more"> / Résumé</span></summary><div><a href="/documents/anik-tahabilder-security-researcher-resume.pdf" download>Résumé PDF</a><a href="/cv.html">Full CV page</a></div></details>
     </div>
   </div>
 </header>
