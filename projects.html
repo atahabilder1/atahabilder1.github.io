@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Anik Tahabilder</title>
+  <meta name="description" content="Tools, contracts and experiments by Anik Tahabilder: AI agents, smart contracts, zero-knowledge, networking. Many run as live demos.">
+  <meta name="author" content="Anik Tahabilder">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tahabilder.com/projects.html">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tahabilder.com/projects.html">
+  <meta property="og:site_name" content="Anik Tahabilder">
+  <meta property="og:title" content="Projects – Anik Tahabilder">
+  <meta property="og:description" content="Tools, contracts and experiments by Anik Tahabilder: AI agents, smart contracts, zero-knowledge, networking. Many run as live demos.">
+  <meta property="og:image" content="https://tahabilder.com/image/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@atahabilder1">
+  <link rel="icon" type="image/png" href="image/favicon.png">
+  <link rel="apple-touch-icon" href="image/favicon.png">
+  <link rel="preload" href="assets/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css?v=6">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="./">Anik Tahabilder</a>
+    <nav class="site-nav" id="site-nav" aria-label="Site">
+      <a href="/#research">Research</a>
+      <a href="/#publications">Publications</a>
+      <a href="/#projects">Projects</a>
+      <a href="/#contributions">Contributions</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Projects</h1>
+      <p>Tools, contracts and experiments beside my main research. Anything marked Demo is running right now on my own servers.</p>
+    </header>
+  </div>
+  <section class="band" id="projects" aria-label="Projects" style="border-top:0;padding-top:0">
+    <div class="wrap">
+      <form class="finder" role="search" action="#projects">
+        <label for="proj-q">Search projects</label>
+        <div class="finder-row">
+          <input id="proj-q" type="search" placeholder="Solidity, LLM, Rust, zero-knowledge" autocomplete="off" spellcheck="false">
+          <button type="button" class="copy clear-q" hidden>Clear</button>
+        </div>
+        <p class="finder-status" aria-live="polite"></p>
+      </form>
+      <div class="pgroup">
+      <h3 class="subhead">AI agents and LLM tools</h3>
+      <p class="group-note">Agents and tools I use myself, most of them running locally.</p>
+      <ul class="plist">
+        <li data-tags="llm agents rag langchain literature review python"><h4><a href="github-projects/research-pilot.html">Research Pilot</a></h4><p>An agent for literature work: searches arXiv and Semantic Scholar, indexes the PDFs and drafts a review with citations.</p><p class="code"><a class="il" href="https://research-pilot.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/Research-pilot"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="rag llm vision document qa python"><h4><a href="github-projects/documind.html">DocuMind</a></h4><p>Ask questions about PDFs, images and documents; vision models and retrieval ground every answer.</p><p class="code"><a class="il" href="https://documind.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/DocuMind"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="privacy pii redaction local llm"><h4>PDFRedact</h4><p>Finds personal information in a PDF with a local LLM and removes it from the file, rather than drawing boxes over text that is still there.</p><p class="code"><a class="il" href="https://pdfredact.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a></p></li>
+        <li data-tags="llm text-to-speech local podcast python"><h4>Meantime</h4><p>Turns a research paper into a two-host podcast on local hardware: a local LLM writes the script, Piper TTS performs it.</p><p class="code"><a class="il" href="https://meantime.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/meantime"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="llm sql database natural language python"><h4>AskSQL</h4><p>Ask a database questions in plain English.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/AskSQL"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="llm document generation"><h4><a href="github-projects/resumebuilder.html">ResumeBuilder</a></h4><p>An LLM assistant that writes tailored resumes and cover letters as PDFs.</p></li>
+      </ul>
+      </div>
+      <div class="pgroup">
+      <h3 class="subhead">Smart contracts, DeFi and zero-knowledge</h3>
+      <p class="group-note">Contracts, wallets and protocols I built to understand the systems I audit.</p>
+      <ul class="plist">
+        <li data-tags="zero-knowledge verifiable computation distributed ml rust gpu"><h4><a href="github-projects/enclaveml.html">EnclaveML</a></h4><p>Distributed ML inference in Rust: work is split across GPU nodes, and each result carries a zero-knowledge proof the aggregator verifies.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/EnclaveML"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="solidity zero-knowledge chainlink vrf circom"><h4><a href="github-projects/fortuna-lottery.html">Fortuna Lottery</a></h4><p>A provably fair lottery: Chainlink VRF picks the winner, Circom circuits keep players private.</p><p class="code"><a class="il" href="https://fortuna-lottery.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/Fortuna-lottery"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="ethereum wallet cryptography stealth addresses typescript"><h4><a href="github-projects/trinity-wallet.html">Trinity Wallet</a></h4><p>An Ethereum wallet for desktop and mobile with encrypted key storage and stealth addresses (EIP-5564).</p><p class="code"><a class="il" href="https://trinity-wallet.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/Trinity-wallet"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="solana rust defi lending"><h4><a href="github-projects/deswift.html">DeSwift</a></h4><p>Interbank lending on Solana, modelled on SWIFT and the Fed Funds market, with repo-style collateral and SOFR-like rates.</p><p class="code"><a class="il" href="https://deswift.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/DeSwift"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="nft solidity erc-721 foundry"><h4><a href="github-projects/royaltify.html">Royaltify</a></h4><p>An NFT marketplace with on-chain royalties (ERC-721 and EIP-2981), reentrancy-safe trades and pull payments.</p><p class="code"><a class="il" href="https://royaltify.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Demo</a><a class="il" href="https://github.com/atahabilder1/Royaltify"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="static analysis solidity smart contract audit typescript"><h4><a href="github-projects/4naly3er.html">4naly3er</a></h4><p>A fork of the 4naly3er static analyzer with my own detectors.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/4naly3er"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="defi flash loans aave solidity"><h4><a href="github-projects/flashx.html">FlashX</a></h4><p>A flash loan on Aave V3: borrow, run a mock arbitrage and repay in one transaction.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Flashx"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="defi staking erc-20 solidity"><h4><a href="github-projects/yield-lock.html">YieldLock</a></h4><p>ERC-20 staking that rewards long-term holders and penalises early withdrawal.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Yield-lock"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="knowledge base smart contract security"><h4><a href="github-projects/awesome-smart-contract.html">Awesome Smart Contract Security</a></h4><p>My annotated fork of the curated list of papers, tools, CTFs and audit checklists.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Awesome-Smart-Contract-Security-Anik"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+      </ul>
+      </div>
+      <div class="pgroup">
+      <h3 class="subhead">Systems, networking and tools</h3>
+      <ul class="plist">
+        <li data-tags="homelab networking infrastructure security self-hosted"><h4>Multi-site homelab</h4><p>The three-node, two-site setup that hosts my demos: architecture, networking, security and operations, with sensitive details redacted.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Multi-site-homelab"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="networking quic protocols udp http3 rust"><h4><a href="github-projects/quic-protocol.html">QUIC connection migration</a></h4><p>An interactive simulation of how QUIC keeps a connection alive through Wi-Fi to cellular switches, NAT rebinding and IP changes.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/quic-server-migration"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="rust pdf editor desktop"><h4>PdfCraft</h4><p>A PDF reader and editor written from scratch in Rust.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/pdfcraft"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="chrome extension typescript offline privacy"><h4>PhraseTab</h4><p>A private, offline Chrome extension that teaches English phrases on every new tab.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/PhraseTab"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="linux bash screenshot snap"><h4><a href="github-projects/fastcapture.html">Fastcapture</a></h4><p>Area screenshots on Ubuntu straight to the clipboard. On the Snap Store.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Fastcapture"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+      </ul>
+      </div>
+      <div class="pgroup">
+      <h3 class="subhead">Data science and machine learning</h3>
+      <p class="group-note">Earlier work, before I moved to security.</p>
+      <ul class="plist">
+        <li data-tags="machine learning xgboost imbalanced gpu python"><h4><a href="github-projects/credit-card-fraud.html">Credit card fraud detection</a></h4><p>GPU XGBoost with SMOTE and ADASYN for heavily imbalanced fraud data.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Credit-Card-Fraud-Detection"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="recommender pytorch collaborative filtering python"><h4><a href="github-projects/movie-recommendation.html">Movie recommendation</a></h4><p>Neural collaborative filtering plus content-based ranking over 65K movies.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Movie-Recommendation-System"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="nlp transformers fake news python"><h4><a href="github-projects/factcheck.html">FactCheck</a></h4><p>Fake news classification with classic ML and transformer models.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/FactCheck"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="qsar chemistry rdkit xgboost python"><h4><a href="github-projects/drug-bioactivity.html">Drug bioactivity prediction</a></h4><p>A QSAR model predicting IC50 potency from ChEMBL data and Morgan fingerprints.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/Drug-Bioactivity-Prediction"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+        <li data-tags="machine learning tutorials jupyter"><h4><a href="github-projects/kaggle.html">Kaggle guide</a></h4><p>22 hands-on ML projects, from data exploration to distributed training.</p><p class="code"><a class="il" href="https://github.com/atahabilder1/kaggle"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p></li>
+      </ul>
+      </div>
+      <p class="none" hidden>No projects match. Try a broader word, such as "Solidity" or "LLM".</p>
+      <p><a class="il" href="https://github.com/atahabilder1?tab=repositories"><svg class="i" aria-hidden="true"><use href="image/icons.svg#github"/></svg>All repositories on GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span class="il"><svg class="i" aria-hidden="true"><use href="image/icons.svg#pin"/></svg>Anik Tahabilder, Wayne State University, Detroit</span>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/atahabilder1" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="image/icons.svg#github"/></svg></a>
+      <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg class="i" aria-hidden="true"><use href="image/icons.svg#scholar"/></svg></a>
+      <a href="https://www.linkedin.com/in/tahabilder/" aria-label="LinkedIn" title="LinkedIn"><svg class="i" aria-hidden="true"><use href="image/icons.svg#linkedin"/></svg></a>
+      <a href="https://orcid.org/0000-0002-9555-6727" aria-label="ORCID" title="ORCID"><svg class="i" aria-hidden="true"><use href="image/icons.svg#id"/></svg></a>
+      <a href="/blog/" aria-label="Blog" title="Blog"><svg class="i" aria-hidden="true"><use href="image/icons.svg#rss"/></svg></a>
+      <a href="mailto:tahabilderanik@gmail.com" aria-label="Email" title="Email"><svg class="i" aria-hidden="true"><use href="image/icons.svg#mail"/></svg></a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/site.js?v=21" defer></script>
+</body>
+</html>

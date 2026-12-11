@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research – Anik Tahabilder</title>
+  <meta name="description" content="Security research by Anik Tahabilder: AI agents for smart contract auditing, zero-knowledge verifier analysis, and blockchain-based routing security.">
+  <meta name="author" content="Anik Tahabilder">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tahabilder.com/research.html">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tahabilder.com/research.html">
+  <meta property="og:site_name" content="Anik Tahabilder">
+  <meta property="og:title" content="Research – Anik Tahabilder">
+  <meta property="og:description" content="Security research by Anik Tahabilder: AI agents for smart contract auditing, zero-knowledge verifier analysis, and blockchain-based routing security.">
+  <meta property="og:image" content="https://tahabilder.com/image/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@atahabilder1">
+  <link rel="icon" type="image/png" href="image/favicon.png">
+  <link rel="apple-touch-icon" href="image/favicon.png">
+  <link rel="preload" href="assets/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css?v=6">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="./">Anik Tahabilder</a>
+    <nav class="site-nav" id="site-nav" aria-label="Site">
+      <a href="/#research">Research</a>
+      <a href="/#publications">Publications</a>
+      <a href="/#projects">Projects</a>
+      <a href="/#contributions">Contributions</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#contact">Contact</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Research</h1>
+      <p>My PhD work is about finding security bugs in smart contracts and blockchain systems, mostly with static analysis and AI agents. Each project says what problem it tackles, what I built, and where to find the code.</p>
+    </header>
+  </div>
+  <section class="band" aria-labelledby="ai-audit">
+    <div class="wrap">
+      <div class="band-head"><h2 id="ai-audit">AI agents for smart contract auditing</h2></div>
+      <ul class="rows">
+        <li class="row" id="actorai">
+          <h3>ActorAI <span class="when">PhD research, Big Data Research Lab, 2021 to now</span></h3>
+          <div><p class="problem">Static analyzers flag a lot, and someone still has to turn their output into an audit a person can sign.</p><p>Human-in-the-loop, multi-agent auditing. Specialist LLM agents for reentrancy, access control and arithmetic review the code after Slither, a person approves each finding, and the output is an audit report with severity ratings, Foundry fuzz tests and fix suggestions. The training pipeline covers 500+ professional audit reports, and our deep learning models reach above 85% accuracy on vulnerability classification.</p></div>
+          <p class="links"><a class="il" href="github-projects/actor.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/Actor"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="triton">
+          <h3>Triton <span class="when">PhD research</span></h3>
+          <div><p class="problem">Single-view detectors miss bugs that only show up when you combine how a contract is written with how it runs.</p><p>Detects eight vulnerability types in Solidity by fusing static (Slither, program dependence graphs), dynamic (Mythril) and semantic (CodeBERT) views with graph attention, LSTM and transformer layers.</p></div>
+          <p class="links"><a class="il" href="github-projects/triton.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/Triton"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="auditagent">
+          <h3>AuditAgent <span class="when">Tool, live</span></h3>
+          <div><p class="problem">Static analyzer findings are hard to read and act on.</p><p>Paste a Solidity contract and get a findings report: Slither and Mythril run first, then an LLM explains each finding in plain language and suggests a fix.</p></div>
+          <p class="links"><a class="il" href="https://auditagent.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Open demo</a><a class="il" href="github-projects/audit-agent.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/AuditAgent"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="audit-tools">
+          <h3>Audit Tools Evaluation <span class="when">Benchmark</span></h3>
+          <div><p class="problem">How accurate are smart contract vulnerability detectors, and how often do they cry wolf?</p><p>A benchmark across seven kinds of tool (static analysis, symbolic execution, fuzzing, formal verification, ML/DL, LLM agents and hybrid), measuring Slither, Mythril, GPTScan and others on accuracy, coverage and scalability. It supports a review paper.</p></div>
+          <p class="links"><a class="il" href="github-projects/smart-contract-audit-tools.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/SmartContractAuditToolsEvaluation"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="aicontractcheck">
+          <h3>AIContractCheck <span class="when">Study</span></h3>
+          <div><p class="problem">Developers now ask LLMs to write smart contracts. Are those contracts safe to deploy?</p><p>An analysis of LLM-generated Solidity contracts and the vulnerabilities they ship with.</p></div>
+          <p class="links"><a class="il" href="https://github.com/atahabilder1/AIContractCheck"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="zk">
+    <div class="wrap">
+      <div class="band-head"><h2 id="zk">Zero-knowledge and privacy</h2></div>
+      <ul class="rows">
+        <li class="row" id="zkscan">
+          <h3>ZKScan <span class="when">IEEE AIBThings 2026, first author</span></h3>
+          <div><p class="problem">Zero-knowledge proofs on Ethereum are checked by on-chain verifier contracts. A bug in a verifier breaks the security of everything built on it.</p><p>A static analyzer that detects vulnerabilities in deployed Groth16, PLONK and FFLONK verifier contracts on Ethereum mainnet.</p></div>
+          <p class="links"><a class="il" href="publications.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#file"/></svg>Publication</a></p>
+        </li>
+        <li class="row" id="privgas">
+          <h3>PrivGas <span class="when">IEEE AIBThings 2026, second author</span></h3>
+          <div><p class="problem">A stealth address hides who received funds, but paying gas from it can link it back to its owner.</p><p>A privacy-preserving gas sponsorship protocol for blockchain stealth addresses.</p></div>
+          <p class="links"><a class="il" href="publications.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#file"/></svg>Publication</a></p>
+        </li>
+        <li class="row" id="eip7702">
+          <h3>EIP-7702 delegation screening <span class="when">Manuscript</span></h3>
+          <div><p class="problem">EIP-7702 lets an ordinary account delegate its code to a contract, which gives phishing a new and very powerful target.</p><p>Pre-authorization screening of EIP-7702 delegations, evaluated against an adaptive adversary whose executions are audited.</p></div>
+          <p class="links"><a class="il" href="publications.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#file"/></svg>Publication</a></p>
+        </li>
+        <li class="row" id="cryptohound">
+          <h3>CryptoHound <span class="when">Tool, live</span></h3>
+          <div><p class="problem">Wash trading and laundering detectors ask you to trust their output.</p><p>Monitors NEAR transactions for wash trading, laundering and bot activity, and proves each detection with a RISC Zero zero-knowledge proof. Rust and React.</p></div>
+          <p class="links"><a class="il" href="https://cryptohound.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Open demo</a><a class="il" href="github-projects/cryptohound.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/CryptoHound"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="net">
+    <div class="wrap">
+      <div class="band-head"><h2 id="net">Ethereum, cross-chain and network security</h2></div>
+      <ul class="rows">
+        <li class="row" id="bgp-sentry">
+          <h3>BGP-Sentry <span class="when">NIDS Lab, 2024 to now</span></h3>
+          <div><p class="problem">Anyone on the internet can announce a route they don't own, and traffic follows.</p><p>A permissioned blockchain that records BGP announcements, with a proof-of-announcement protocol, reputation-based consensus, token staking and AS-level graph models for spotting hijacks and route leaks. I designed the consensus and the smart contracts.</p></div>
+          <p class="links"><a class="il" href="github-projects/bgp-sentry.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/BGP-Sentry"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a><a class="il" href="https://github.com/atahabilder1/bgp-sentry-artifact"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Artifact</a></p>
+        </li>
+        <li class="row" id="spectre">
+          <h3>SPECTRE <span class="when">Tool</span></h3>
+          <div><p class="problem">Every Ethereum fork changes the EVM, and client bugs at that layer are catastrophic.</p><p>A security assurance toolkit with its own Python EVM, for compliance testing, differential analysis, fuzzing and adversarial validation across forks.</p></div>
+          <p class="links"><a class="il" href="https://github.com/atahabilder1/SPECTRE"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="xpose">
+          <h3>XPOSE <span class="when">Research framework</span></h3>
+          <div><p class="problem">An exploit on one chain or bridge rarely stays there.</p><p>Models cross-chain dependencies as a graph, simulates how attacks spread, scores systemic risk with contagion metrics and tests XBREAK, a circuit-breaker defence.</p></div>
+          <p class="links"><a class="il" href="https://github.com/atahabilder1/Xpose"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+        <li class="row" id="depegscope">
+          <h3>DepegScope <span class="when">Research framework</span></h3>
+          <div><p class="problem">When a stablecoin loses its peg, which protocols go down with it?</p><p>Maps DeFi protocol dependencies and simulates liquidation cascades, using Terra/UST and USDC/SVB as historical cases.</p></div>
+          <p class="links"><a class="il" href="github-projects/depegscope.html"><svg class="i" aria-hidden="true"><use href="image/icons.svg#link"/></svg>Overview</a><a class="il" href="https://github.com/atahabilder1/DepegScope"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="teach">
+    <div class="wrap">
+      <div class="band-head"><h2 id="teach">Teaching</h2></div>
+      <ul class="rows">
+        <li class="row" id="hackthedefi">
+          <h3>HackTheDeFi <span class="when">Graduate smart contract security course, 2026</span></h3>
+          <div><p class="problem">Students learning smart contract security need real targets, not slides.</p><p>A hacking range on a private chain. Each student attacks deliberately vulnerable contracts guarding their own vault, with an exploit lab and a leaderboard.</p></div>
+          <p class="links"><a class="il" href="https://hackthedefi.tahabilder.com/"><svg class="i" aria-hidden="true"><use href="image/icons.svg#live"/></svg>Open the range</a></p>
+        </li>
+        <li class="row" id="csc5991">
+          <h3>CSC 5991 notebooks <span class="when">Introduction to Large Language Models</span></h3>
+          <div><p class="problem">Students need to run what the lectures describe.</p><p>Interactive Jupyter notebooks that accompany the course.</p></div>
+          <p class="links"><a class="il" href="https://github.com/atahabilder1/CSC5991"><svg class="i" aria-hidden="true"><use href="image/icons.svg#code"/></svg>Code</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span class="il"><svg class="i" aria-hidden="true"><use href="image/icons.svg#pin"/></svg>Anik Tahabilder, Wayne State University, Detroit</span>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/atahabilder1" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="image/icons.svg#github"/></svg></a>
+      <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg class="i" aria-hidden="true"><use href="image/icons.svg#scholar"/></svg></a>
+      <a href="https://www.linkedin.com/in/tahabilder/" aria-label="LinkedIn" title="LinkedIn"><svg class="i" aria-hidden="true"><use href="image/icons.svg#linkedin"/></svg></a>
+      <a href="https://orcid.org/0000-0002-9555-6727" aria-label="ORCID" title="ORCID"><svg class="i" aria-hidden="true"><use href="image/icons.svg#id"/></svg></a>
+      <a href="/blog/" aria-label="Blog" title="Blog"><svg class="i" aria-hidden="true"><use href="image/icons.svg#rss"/></svg></a>
+      <a href="mailto:tahabilderanik@gmail.com" aria-label="Email" title="Email"><svg class="i" aria-hidden="true"><use href="image/icons.svg#mail"/></svg></a>
+    </nav>
+  </div>
+</footer>
+
+<script src="js/site.js?v=21" defer></script>
+</body>
+</html>

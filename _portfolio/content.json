@@ -1,0 +1,748 @@
+{
+  "updates": [
+    [
+      "Nov 2026",
+      "Launched HackTheDeFi, a hacking range for our graduate smart contract security course."
+    ],
+    [
+      "Sep 2026",
+      "Two papers accepted at IEEE AIBThings 2026: ZKScan and PrivGas."
+    ],
+    [
+      "Summer 2025",
+      "Taught CSC 4710, Database Systems, as instructor of record."
+    ],
+    [
+      "Fall 2024",
+      "Finished my MS in Computer Science at Wayne State; named to the Graduate Dean's List."
+    ],
+    [
+      "Sep 2024",
+      "Started BGP-Sentry at the NIDS Lab."
+    ]
+  ],
+  "research": [
+    [
+      "cube",
+      "Smart contract security",
+      "I study how to detect vulnerabilities in Ethereum contracts and on-chain zero-knowledge proof verifiers.",
+      [
+        "Ethereum",
+        "Solidity",
+        "Static analysis"
+      ]
+    ],
+    [
+      "network",
+      "Network & internet security",
+      "I study how networks can validate BGP announcements and detect route hijacks and leaks.",
+      [
+        "BGP",
+        "Route validation",
+        "Distributed trust"
+      ]
+    ],
+    [
+      "agent",
+      "LLM & AI agent security",
+      "I build and evaluate LLM agents for security analysis, with a focus on tool-assisted reasoning and human review.",
+      [
+        "LLM agents",
+        "Human review",
+        "Evaluation"
+      ]
+    ]
+  ],
+  "publications": [
+    {
+      "title": "ZKScan: A Static Analyzer for Smart Contract Based Zero-Knowledge Proof Verifiers on Blockchains",
+      "authors": "Anik Tahabilder, M. M. Imran, Changxin Bai, Qiang Zhu, Shiyong Lu",
+      "venue": "IEEE AIBThings 2026",
+      "year": 2026,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Blockchain security",
+      "featured": true,
+      "summary": "Detects vulnerabilities in deployed Ethereum contracts that verify zero-knowledge proofs.",
+      "bibtex": "@inproceedings{TahabilderIBZL26,\n  title = {ZKScan: A Static Analyzer for Smart Contract Based Zero-Knowledge Proof Verifiers on Blockchains},\n  author = {Anik Tahabilder and M. M. Imran and Changxin Bai and Qiang Zhu and Shiyong Lu},\n  booktitle = {IEEE AIBThings},\n  year = {2026},\n  pages = {1--5},\n  doi = {10.1109/AIBThings71029.2026.11771470}\n}",
+      "links": {
+        "DOI": "https://doi.org/10.1109/AIBThings71029.2026.11771470",
+        "Publication record": "https://dblp.org/rec/conf/aibthings/TahabilderIBZL26"
+      }
+    },
+    {
+      "title": "PrivGas: A Privacy-Preserving Gas Sponsorship Protocol for Blockchain Stealth Addresses",
+      "authors": "M. M. Imran, Anik Tahabilder, Changxin Bai, Qiang Zhu, Shiyong Lu",
+      "venue": "IEEE AIBThings 2026",
+      "year": 2026,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Blockchain security",
+      "featured": true,
+      "summary": "Proposes gas sponsorship for stealth addresses to reduce the risk of linking an address to its owner.",
+      "bibtex": "@inproceedings{ImranTBZL26,\n  title = {PrivGas: A Privacy-Preserving Gas Sponsorship Protocol for Blockchain Stealth Addresses},\n  author = {M. M. Imran and Anik Tahabilder and Changxin Bai and Qiang Zhu and Shiyong Lu},\n  booktitle = {IEEE AIBThings},\n  year = {2026},\n  pages = {1--5},\n  doi = {10.1109/AIBThings71029.2026.11771411}\n}",
+      "links": {
+        "DOI": "https://doi.org/10.1109/AIBThings71029.2026.11771411",
+        "Publication record": "https://dblp.org/rec/conf/aibthings/ImranTBZL26"
+      }
+    },
+    {
+      "title": "Pre-Authorization Screening of EIP-7702 Account Delegation in Ethereum Blockchain under an Execution-Audited Adaptive Adversary",
+      "authors": "M. M. Imran, A. Tahabilder, C. Bai, Q. Zhu, S. Lu",
+      "venue": "Manuscript",
+      "year": null,
+      "kind": "Manuscript",
+      "status": "In review",
+      "topic": "Blockchain security",
+      "featured": true,
+      "summary": "Studies pre-authorization screening for Ethereum account delegation under EIP-7702."
+    },
+    {
+      "title": "A Generic Efficient Scientific Workflow Engine for the Optimizations of Run-Time Execution",
+      "authors": "Changxin Bai, Junwen Liu, Anik Tahabilder, M. M. Imran, Shiyong Lu, Dunren Che",
+      "venue": "IEEE SSE 2023",
+      "year": 2023,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Systems",
+      "featured": true,
+      "summary": "Develops a scientific workflow engine that optimizes workflow execution at run time.",
+      "bibtex": "@inproceedings{BaiLTILC23,\n  title = {A Generic Efficient Scientific Workflow Engine for the Optimizations of Run-Time Execution},\n  author = {Changxin Bai and Junwen Liu and Anik Tahabilder and M. M. Imran and Shiyong Lu and Dunren Che},\n  booktitle = {IEEE SSE},\n  year = {2023},\n  pages = {98--103},\n  doi = {10.1109/SSE60056.2023.00023}\n}",
+      "links": {
+        "DOI": "https://doi.org/10.1109/SSE60056.2023.00023"
+      }
+    },
+    {
+      "title": "A Deep Learning Approach for Lane Marking Detection Applying Encode-Decode Instant Segmentation Network",
+      "authors": "A. Al Mamun, P. P. Em, M. J. Hossen, B. Jahan, A. Tahabilder",
+      "venue": "Heliyon 9(3), Elsevier",
+      "year": 2023,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{al2023deep,\n  title={A deep learning approach for lane marking detection applying encode-decode instant segmentation network},\n  author={Al Mamun, Abdullah and Em, Poh Ping and Hossen, Md Jakir and Jahan, Busrat and Tahabilder, Anik},\n  journal={Heliyon},\n  volume={9},\n  number={3},\n  year={2023},\n  publisher={Elsevier}\n}"
+    },
+    {
+      "title": "Short-Term Rainfall Prediction Using Supervised Machine Learning",
+      "authors": "N. J. Prottasha, A. Tahabilder, M. Kowsher, M. S. Mia, K. T. Kobra",
+      "venue": "Advances in Technology Innovation 8(2)",
+      "year": 2023,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{tahabilder2023_5,\n  title = {Short-Term Rainfall Prediction Using Supervised Machine Learning},\n  author = {N. J. Prottasha and A. Tahabilder and M. Kowsher and M. S. Mia and K. T. Kobra},\n  journal = {Advances in Technology Innovation 8(2)},\n  year = {2023}\n}"
+    },
+    {
+      "title": "A Comprehensive Review on Lane Marking Detection Using Deep Neural Networks",
+      "authors": "A. A. Mamun, P. P. Em, J. Hossen, A. Tahabilder, B. Jahan",
+      "venue": "Sensors 22(19), MDPI",
+      "year": 2022,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{mamun2022comprehensive,\n  title={A comprehensive review on lane marking detection using deep neural networks},\n  author={Mamun, Abdullah Al and Ping, Em Poh and Hossen, Jakir and Tahabilder, Anik and Jahan, Busrat},\n  journal={Sensors},\n  volume={22},\n  number={19},\n  pages={7682},\n  year={2022},\n  publisher={MDPI}\n}"
+    },
+    {
+      "title": "A Deep Learning Approach for COVID-19 and Pneumonia Detection from Chest X-ray Images",
+      "authors": "A. Musha, A. A. Mamun, A. Tahabilder, M. J. Hossen, B. Jahan, S. Ranjbari",
+      "venue": "IJECE 12(4)",
+      "year": 2022,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{musha2022deep,\n  title={A deep learning approach for COVID-19 and pneumonia detection from chest X-ray images.},\n  author={Musha, Ahmmad and Al Mamun, Abdullah and Tahabilder, Anik and Hossen, Md Jakir and Jahan, Busrat and Ranjbari, Sima},\n  journal={International Journal of Electrical \\& Computer Engineering (2088-8708)},\n  volume={12},\n  number={4},\n  year={2022}\n}"
+    },
+    {
+      "title": "Efficient Lane Marking Detection Using Deep Learning Technique with Differential and Cross-Entropy Loss",
+      "authors": "A. Al Mamun, P. P. Em, M. J. Hossen, A. Tahabilder, B. Jahan",
+      "venue": "IJECE 12(4)",
+      "year": 2022,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{al2022efficient,\n  title={Efficient lane marking detection using deep learning technique with differential and cross-entropy loss.},\n  author={Al Mamun, Abdullah and Em, Poh Ping and Hossen, Md Jakir and Tahabilder, Anik and Jahan, Busrat},\n  journal={International Journal of Electrical \\& Computer Engineering (2088-8708)},\n  volume={12},\n  number={4},\n  year={2022}\n}"
+    },
+    {
+      "title": "Acute Lymphoblastic Leukemia Detection Approach Using Color Threshold and Morphological Techniques",
+      "authors": "A. Al Mamun, M. J. Hossen, A. Tahabilder, A. Musha, R. Hasnat, S. K. Saha",
+      "venue": "IJECE 12(4), IAES",
+      "year": 2022,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{tahabilder2022_9,\n  title = {Acute Lymphoblastic Leukemia Detection Approach Using Color Threshold and Morphological Techniques},\n  author = {A. Al Mamun and M. J. Hossen and A. Tahabilder and A. Musha and R. Hasnat and S. K. Saha},\n  journal = {IJECE 12(4), IAES},\n  year = {2022}\n}"
+    },
+    {
+      "title": "A Review on Heart Diseases Prediction Using Artificial Intelligence",
+      "authors": "R. Hasnat, A. A. Mamun, A. Musha, A. Tahabilder",
+      "venue": "MIET 2022, Springer Nature",
+      "year": 2022,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{hasnat2022review,\n  title={A Review on Heart Diseases Prediction Using Artificial Intelligence},\n  author={Hasnat, Rehnuma and Al Mamun, Abdullah and Musha, Ahmmad and Tahabilder, Anik},\n  booktitle={International Conference on Machine Intelligence and Emerging Technologies},\n  pages={41--54},\n  year={2022},\n  organization={Springer Nature Switzerland Cham}\n}"
+    },
+    {
+      "title": "An Automated Coronavirus Disease Detection Approach Using a Deep Neural Network from X-ray Images",
+      "authors": "A. Musha, A. A. Mamun, A. Tahabilder, B. Jahan, R. Sultana, M. Akter",
+      "venue": "CIPR 2021, Springer",
+      "year": 2022,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{musha2022automated,\n  title={An Automated Coronavirus Disease Detection Approach Using a Deep Neural Network from X-ray Images},\n  author={Musha, A and Mamun, A Al and Tahabilder, A and Jahan, B and Sultana, R and Akter, M},\n  booktitle={Computational Intelligence in Pattern Recognition: Proceedings of CIPR 2021},\n  pages={427--438},\n  year={2022},\n  organization={Springer Singapore}\n}"
+    },
+    {
+      "title": "Bangla Topic Classification Using Supervised Learning",
+      "authors": "M. Kowsher, A. Tahabilder, N. J. Prottasha, M. Abdur-Rakib, M. Moyez Uddin, P. Saha",
+      "venue": "CIPR 2021, Springer",
+      "year": 2022,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{kowsher2022bangla,\n  title={Bangla topic classification using supervised learning},\n  author={Kowsher, Md and Tahabilder, Anik and Jahan Prottasha, Nusrat and Abdur-Rakib, Md and Moyez Uddin, Md and Saha, Puspita},\n  booktitle={Computational Intelligence in Pattern Recognition: Proceedings of CIPR 2021},\n  pages={505--518},\n  year={2022},\n  organization={Springer Singapore}\n}"
+    },
+    {
+      "title": "LSTM-ANN & BiLSTM-ANN: Hybrid Deep Learning Models for Enhanced Classification Accuracy",
+      "authors": "M. Kowsher, A. Tahabilder, M. Z. I. Sanjid, N. J. Prottasha, M. S. Uddin, M. A. Hossain, M. A. K. Jilani",
+      "venue": "Procedia Computer Science 193, Elsevier",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{kowsher2021lstm,\n  title={LSTM-ANN \\& BiLSTM-ANN: Hybrid deep learning models for enhanced classification accuracy},\n  author={Kowsher, Md and Tahabilder, Anik and Sanjid, Md Zahidul Islam and Prottasha, Nusrat Jahan and Uddin, Md Shihab and Hossain, Md Arman and Jilani, Md Abdul Kader},\n  journal={Procedia Computer Science},\n  volume={193},\n  pages={131--140},\n  year={2021},\n  publisher={Elsevier}\n}"
+    },
+    {
+      "title": "SDSV: Angle Measurement for Supervised Classification",
+      "authors": "M. Kowsher, I. Hossen, A. Tahabilder, N. J. Prottasha, M. M. H. Sarker, N. Ahasan, M. I. Hoque",
+      "venue": "Procedia Computer Science 189, Elsevier",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{kowsher2021sdsv,\n  title={Sdsv: angle measurement for supervised classification},\n  author={Kowsher, Md and Hossen, Imran and Tahabilder, Anik and Prottasha, Nusrat Jahan and Sarker, Md Murad Hossain and Ahasan, Nazmul and Hoque, Md Imdadul},\n  journal={Procedia Computer Science},\n  volume={189},\n  pages={216--223},\n  year={2021},\n  publisher={Elsevier}\n}"
+    },
+    {
+      "title": "Support Directional Shifting Vector: A Direction Based Machine Learning Classifier",
+      "authors": "M. Kowsher, I. Hossen, A. Tahabilder, N. J. Prottasha, K. Habib, Z. R. M. Azmi",
+      "venue": "Emerging Science Journal 5(5)",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{kowsher2021support,\n  title={Support directional shifting vector: A direction based machine learning classifier},\n  author={Kowsher, Md and Hossen, Imran and Tahabilder, Anik and Prottasha, Nusrat Jahan and Habib, Kaiser and Azmi, Zafril Rizal M},\n  journal={Emerging Science Journal},\n  volume={5},\n  number={5},\n  pages={700--713},\n  year={2021}\n}"
+    },
+    {
+      "title": "BanglaLM: Data Mining Based Bangla Corpus for Language Model Research",
+      "authors": "M. Kowsher, M. J. Uddin, A. Tahabilder, M. R. Amin, M. F. Shahriar, M. S. Islam",
+      "venue": "ICIRCA 2021, IEEE",
+      "year": 2021,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{kowsher2021banglalm,\n  title={Banglalm: Data mining based bangla corpus for language model research},\n  author={Kowsher, Md and Uddin, Md Jashim and Tahabilder, Anik and Amin, Md Ruhul and Shahriar, Md Fahim and Sobuj, Md Shohanur Islam},\n  booktitle={2021 Third International Conference on Inventive Research in Computing Applications (ICIRCA)},\n  pages={1435--1438},\n  year={2021},\n  organization={IEEE}\n}"
+    },
+    {
+      "title": "BnVec: Towards the Development of Word Embedding for Bangla Language Processing",
+      "authors": "M. Kowsher, M. J. Uddin, A. Tahabilder, N. J. Prottasha, M. Ahmed, K. R. Alam, T. Sultana",
+      "venue": "IJET 10(2)",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{kowsher2021bnvec,\n  title={BnVec: Towards the development of word embedding for Bangla language processing},\n  author={Kowsher, Md and Uddin, Md Jashim and Tahabilder, Anik and Prottasha, Nusrat Jahan and Ahmed, Mahid and Alam, KR and Sultana, Tamanna},\n  journal={Int. J. Eng. Technol},\n  volume={10},\n  number={2},\n  pages={95},\n  year={2021}\n}"
+    },
+    {
+      "title": "Predicting the Appropriate Mode of Childbirth Using Machine Learning Algorithm",
+      "authors": "M. Kowsher, N. J. Prottasha, A. Tahabilder, K. Habib, M. Abdur-Rakib, M. S. Alam",
+      "venue": "IJACSA 12(5)",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{kowsher2021predicting,\n  title={Predicting the Appropriate Mode of Childbirth using Machine Learning Algorithm},\n  author={Kowsher, Md and Prottasha, Nusrat Jahan and Tahabilder, Anik and Habib, Kaiser and Abdur-Rakib, Md and Alam, Md Shameem},\n  journal={International Journal of Advanced Computer Science and Applications},\n  volume={12},\n  number={5},\n  pages={700--708},\n  year={2021},\n  publisher={The Science and Information Organization}\n}"
+    },
+    {
+      "title": "Small Intestine Bleeding Detection Using Color Threshold and Morphological Operation in WCE Images",
+      "authors": "A. Al Mamun, M. S. Hossain, P. P. Em, A. Tahabilder, R. Sultana, M. A. Islam",
+      "venue": "IJECE 11(4), IAES",
+      "year": 2021,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{al2021small,\n  title={Small intestine bleeding detection using color threshold and morphological operation in WCE images},\n  author={Al Mamun, A and Hossain, MS and Em, Poh Ping and Tahabilder, Anik and Sultana, R and Islam, MA},\n  journal={International Journal of Electrical and Computer Engineering},\n  volume={11},\n  number={4},\n  pages={3040},\n  year={2021},\n  publisher={IAES Institute of Advanced Engineering and Science}\n}"
+    },
+    {
+      "title": "SeqVectorizer: Sequence Representation in Vector Space",
+      "authors": "M. Kowsher, A. Das, M. M. H. Sarker, A. Tahabilder, M. Z. I. Islam",
+      "venue": "NISS 2021",
+      "year": 2021,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{kowsher2021seqvectorizer,\n  title={SeqVectorizer: Sequence Representation in Vector Space},\n  author={Kowsher, Md and Das, Avishek and Hossain Sarker, Md Murad and Tahabilder, Anik and Islam Sanjid, Md Zahidul},\n  booktitle={Proceedings of the 4th International Conference on Networking, Information Systems \\& Security},\n  pages={1--6},\n  year={2021}\n}"
+    },
+    {
+      "title": "Co-optimal PMU Placement for Complete Monitoring of Distributed Generations Installed System",
+      "authors": "A. Tahabilder, A. A. Mamun, N. Rahman, P. K. Ghosh",
+      "venue": "EPREC 2020, Springer, pp. 477–483",
+      "year": 2021,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2021co,\n  title={Co-optimal PMU Placement for Complete Monitoring of Distributed Generations Installed System},\n  author={Tahabilder, Anik and Mamun, AA and Rahman, N and Ghosh, Pronob K},\n  booktitle={Recent Advances in Power Systems: Select Proceedings of EPREC 2020},\n  pages={477--483},\n  year={2021},\n  organization={Springer Singapore}\n}"
+    },
+    {
+      "title": "Knowledge-base Optimization to Reduce the Response Time of Bangla Chatbot",
+      "authors": "M. Kowsher, A. Tahabilder, M. Z. I. Sanjid, N. J. Prottasha, M. M. H. Sarker",
+      "venue": "ICIEV & icIVPR 2020, IEEE",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{kowsher2020knowledge,\n  title={Knowledge-base optimization to reduce the response time of bangla chatbot},\n  author={Kowsher, Md and Tahabilder, Anik and Sanjid, Md Zahidul Islam and Prottasha, Nusrat Jahan and Sarker, Md Murad Hossain},\n  booktitle={2020 Joint 9th International Conference on Informatics, Electronics \\& Vision (ICIEV) and 2020 4th International Conference on Imaging, Vision \\& Pattern Recognition (icIVPR)},\n  pages={1--6},\n  year={2020},\n  organization={IEEE}\n}"
+    },
+    {
+      "title": "Lemmatization Algorithm Development for Bangla NLP",
+      "authors": "M. Kowsher, A. Tahabilder, M. M. H. Sarker, M. Z. I. Sanjid, N. J. Prottasha",
+      "venue": "ICIEV & icIVPR 2020, IEEE",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_23,\n  title = {Lemmatization Algorithm Development for Bangla NLP},\n  author = {M. Kowsher and A. Tahabilder and M. M. H. Sarker and M. Z. I. Sanjid and N. J. Prottasha},\n  booktitle = {ICIEV \\& icIVPR 2020, IEEE},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Graph Theory Based Optimal PMU Allocation Considering ZIB Effects",
+      "authors": "P. K. Ghosh, S. Chatterjee, A. Tahabilder",
+      "venue": "Instrumentation Mesure Métrologie 19",
+      "year": 2020,
+      "kind": "Journal",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@article{tahabilder2020_24,\n  title = {Graph Theory Based Optimal PMU Allocation Considering ZIB Effects},\n  author = {P. K. Ghosh and S. Chatterjee and A. Tahabilder},\n  journal = {Instrumentation Mesure Métrologie 19},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Impact-Learning: A Robust Machine Learning Algorithm",
+      "authors": "M. Kowsher, A. Tahabilder, S. A. Murad",
+      "venue": "ICCCM 2020, ACM",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_25,\n  title = {Impact-Learning: A Robust Machine Learning Algorithm},\n  author = {M. Kowsher and A. Tahabilder and S. A. Murad},\n  booktitle = {ICCCM 2020, ACM},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Convenient Way to Detect Ulcer in Wireless Capsule Endoscopy Through Fuzzy Logic Technique",
+      "authors": "A. Al Mamun, M. S. Hossain, M. E. Khallil, A. Tahabilder, T. K. Das, R. Islam",
+      "venue": "IEEE TENSYMP 2020",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_26,\n  title = {Convenient Way to Detect Ulcer in Wireless Capsule Endoscopy Through Fuzzy Logic Technique},\n  author = {A. Al Mamun and M. S. Hossain and M. E. Khallil and A. Tahabilder and T. K. Das and R. Islam},\n  booktitle = {IEEE TENSYMP 2020},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Building Kilobots In-House for Shape-Formation",
+      "authors": "A. Tahabilder, Y. Yan",
+      "venue": "IEEE SoutheastCon 2020",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_27,\n  title = {Building Kilobots In-House for Shape-Formation},\n  author = {A. Tahabilder and Y. Yan},\n  booktitle = {IEEE SoutheastCon 2020},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Machine Learning Based Recommendation Systems for the Mode of Childbirth",
+      "authors": "M. Kowsher, N. J. Prottasha, A. Tahabilder, M. B. Islam",
+      "venue": "ICONCS 2020, Springer",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_28,\n  title = {Machine Learning Based Recommendation Systems for the Mode of Childbirth},\n  author = {M. Kowsher and N. J. Prottasha and A. Tahabilder and M. B. Islam},\n  booktitle = {ICONCS 2020, Springer},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Ulcer Detection in Wireless Capsule Endoscopy Using Locally Computed Features",
+      "authors": "M. S. Hossain, A. Al Mamun, T. Ghosh, M. G. Hasan, M. M. Hossain, et al",
+      "venue": "ICONCS 2020, Springer",
+      "year": 2020,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2020_29,\n  title = {Ulcer Detection in Wireless Capsule Endoscopy Using Locally Computed Features},\n  author = {M. S. Hossain and A. Al Mamun and T. Ghosh and M. G. Hasan and M. M. Hossain and et al},\n  booktitle = {ICONCS 2020, Springer},\n  year = {2020}\n}"
+    },
+    {
+      "title": "Distribution System Monitoring by Using Micro-PMU in Graph-Theoretic Way",
+      "authors": "A. Tahabilder, P. K. Ghosh, S. Chatterjee, N. Rahman",
+      "venue": "ICAEE 2017, IEEE",
+      "year": 2017,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2017_30,\n  title = {Distribution System Monitoring by Using Micro-PMU in Graph-Theoretic Way},\n  author = {A. Tahabilder and P. K. Ghosh and S. Chatterjee and N. Rahman},\n  booktitle = {ICAEE 2017, IEEE},\n  year = {2017}\n}"
+    },
+    {
+      "title": "Optimal PMU Placement for Complete System Observability and Fault Observability Using Graph Theory",
+      "authors": "P. K. Ghosh, A. Tahabilder",
+      "venue": "iEECON 2017, IEEE",
+      "year": 2017,
+      "kind": "Conference",
+      "status": "Published",
+      "topic": "Earlier research",
+      "featured": false,
+      "bibtex": "@inproceedings{tahabilder2017_31,\n  title = {Optimal PMU Placement for Complete System Observability and Fault Observability Using Graph Theory},\n  author = {P. K. Ghosh and A. Tahabilder},\n  booktitle = {iEECON 2017, IEEE},\n  year = {2017}\n}"
+    }
+  ],
+  "projects": [
+    {
+      "name": "BGP-Sentry",
+      "category": "Network security",
+      "status": "Research system",
+      "summary": "Distributed validation of BGP announcements to detect route hijacks.",
+      "tags": [
+        "BGP",
+        "Blockchain",
+        "Graph modeling"
+      ],
+      "links": {
+        "GitHub": "https://github.com/atahabilder1/BGP-Sentry",
+        "Artifact": "https://github.com/atahabilder1/bgp-sentry-artifact",
+        "Overview": "github-projects/bgp-sentry.html"
+      },
+      "details": {
+        "Problem": "An autonomous system can announce an unauthorized route and redirect traffic.",
+        "Approach": "BGP announcements are recorded in a permissioned ledger. Proof of announcement and reputation-based consensus support validation, while AS-level graphs help identify suspicious routes.",
+        "My contribution": "Designed the consensus mechanism and smart contracts at the NIDS Lab."
+      },
+      "image": "image/demos/bgp-sentry.webp",
+      "alt": "BGP-Sentry overview: peer-to-peer consensus between autonomous systems and a blockchain ledger"
+    },
+    {
+      "name": "AuditAgent",
+      "category": "AI and agent security",
+      "status": "Public demo",
+      "image": "image/demos/auditagent.webp",
+      "alt": "AuditAgent contract review interface",
+      "summary": "Turns smart contract analyzer output into findings developers can act on.",
+      "tags": [
+        "Slither",
+        "Mythril",
+        "LLMs"
+      ],
+      "links": {
+        "GitHub": "https://github.com/atahabilder1/AuditAgent",
+        "Docs": "github-projects/audit-agent.html",
+        "Live demo": "https://auditagent.tahabilder.com/"
+      },
+      "details": {
+        "Problem": "Raw analyzer output can be difficult to interpret and prioritize.",
+        "Approach": "Slither and Mythril analyze Solidity contracts. An LLM summarizes the resulting findings, explains their implications, and suggests remediation."
+      }
+    },
+    {
+      "name": "ActorAI",
+      "category": "Blockchain security",
+      "status": "PhD research",
+      "summary": "Human-in-the-loop smart contract audits with specialist LLM agents.",
+      "tags": [
+        "Solidity",
+        "LLM agents",
+        "Human review"
+      ],
+      "links": {
+        "GitHub": "https://github.com/atahabilder1/Actor",
+        "Overview": "github-projects/actor.html"
+      },
+      "details": {
+        "Problem": "Audit teams need to turn analyzer findings into reports that a reviewer can sign off on.",
+        "Approach": "Specialist agents review findings after static analysis. A human approves findings before report generation.",
+        "Research scope": "The training pipeline covers more than 500 professional audit reports."
+      },
+      "image": "image/demos/actorai.webp",
+      "alt": "ActorAI overview: audit pipeline from Solidity code through Slither and LLM agents to human review"
+    },
+    {
+      "name": "HackTheDeFi",
+      "category": "Research infrastructure",
+      "status": "Teaching platform",
+      "image": "image/demos/hackthedefi.webp",
+      "alt": "HackTheDeFi course platform interface",
+      "summary": "A smart contract security training environment built for a graduate course.",
+      "tags": [
+        "Ethereum",
+        "Solidity",
+        "Teaching"
+      ],
+      "links": {
+        "Live site": "https://hackthedefi.tahabilder.com/"
+      },
+      "details": {
+        "Motivation": "Students need hands-on practice reviewing smart contract security.",
+        "My contribution": "Built the course environment, which includes an isolated chain for student exercises."
+      }
+    },
+    {
+      "name": "Triton",
+      "category": "Blockchain security",
+      "status": "PhD research",
+      "summary": "Combines static, dynamic and semantic signals to classify Solidity bugs.",
+      "tags": [
+        "CodeBERT",
+        "Graph learning",
+        "Solidity"
+      ],
+      "links": {
+        "GitHub": "https://github.com/atahabilder1/Triton",
+        "Docs": "github-projects/triton.html"
+      },
+      "details": {
+        "Approach": "Fuses program-dependence graphs, symbolic analysis, and semantic features to classify eight vulnerability types."
+      },
+      "image": "image/demos/triton.webp",
+      "alt": "Triton overview: static, dynamic and semantic analysis feeding a fused vulnerability detector"
+    },
+    {
+      "name": "DocuMind",
+      "category": "Software engineering",
+      "status": "Public demo",
+      "image": "image/demos/documind.webp",
+      "alt": "DocuMind document research interface",
+      "summary": "Document question answering grounded in retrieved passages.",
+      "tags": [
+        "RAG",
+        "LLMs",
+        "Python"
+      ],
+      "links": {
+        "GitHub": "https://github.com/atahabilder1/DocuMind",
+        "Docs": "github-projects/documind.html",
+        "Live demo": "https://documind.tahabilder.com/"
+      },
+      "details": {
+        "Approach": "Retrieves relevant passages from uploaded documents to ground answers."
+      }
+    }
+  ],
+  "contributions": {
+    "Open source": [
+      [
+        "Pull requests",
+        "Fixes and features I contributed, merged by other projects' maintainers.",
+        "https://github.com/search?q=author%3Aatahabilder1+is%3Apr+is%3Amerged&type=pullrequests",
+        "Merged pull requests on GitHub"
+      ],
+      [
+        "AuditAgent",
+        "Explains Solidity analyzer findings and suggests fixes.",
+        "https://github.com/atahabilder1/AuditAgent",
+        "GitHub repository"
+      ],
+      [
+        "Triton",
+        "Detects vulnerabilities by combining program representations.",
+        "https://github.com/atahabilder1/Triton",
+        "GitHub repository"
+      ]
+    ],
+    "Teaching": [
+      [
+        "HackTheDeFi",
+        "A hacking range where my security students exploit vulnerable DeFi.",
+        "https://hackthedefi.tahabilder.com/",
+        "Open the site"
+      ],
+      [
+        "CSC 5991 notebooks",
+        "Interactive notebooks for Introduction to Large Language Models.",
+        "https://github.com/atahabilder1/CSC5991",
+        "Course notebooks"
+      ]
+    ],
+    "Kaggle": [
+      [
+        "AI notebooks and datasets",
+        "AI and machine learning notebooks and datasets, free to reuse.",
+        "https://www.kaggle.com/aniktahabilder",
+        "Kaggle profile"
+      ]
+    ],
+    "Research artifacts": [
+      [
+        "BGP-Sentry artifact",
+        "Reproducible artifact for BGP-Sentry; I built its consensus and contracts.",
+        "https://github.com/atahabilder1/bgp-sentry-artifact",
+        "Research artifact"
+      ]
+    ]
+  },
+  "experience": {
+    "Research experience": [
+      [
+        "2021–present",
+        "PhD researcher",
+        "Big Data Research Lab, Wayne State: AI agents and deep learning for smart contract auditing (ActorAI, Triton, ZKScan)"
+      ],
+      [
+        "2024–present",
+        "Researcher",
+        "NIDS Lab, Wayne State: BGP-Sentry, blockchain-based detection of BGP hijacks"
+      ],
+      [
+        "2020–2021",
+        "Graduate Research Assistant",
+        "Stevens Institute of Technology: machine learning and data analysis"
+      ]
+    ],
+    "Teaching experience": [
+      [
+        "Summer 2025",
+        "Instructor of record",
+        "CSC 4710 Introduction to Database Management Systems, Wayne State"
+      ],
+      [
+        "2022",
+        "Instructor of record",
+        "CSC 3020 Java Programming, Wayne State"
+      ],
+      [
+        "2021–present",
+        "Graduate Teaching Assistant",
+        "Wayne State: labs, grading and office hours for database systems and Java"
+      ],
+      [
+        "2018–2020",
+        "Graduate Teaching Assistant",
+        "Western Carolina University"
+      ]
+    ],
+    "Education": [
+      [
+        "2021–present",
+        "PhD, Computer Science",
+        "Wayne State University, Detroit. Advisor: Prof. Shiyong Lu"
+      ],
+      [
+        "2021–2024",
+        "MS, Computer Science",
+        "Wayne State University"
+      ],
+      [
+        "2018–2020",
+        "MS, Technology",
+        "Western Carolina University"
+      ],
+      [
+        "2012–2016",
+        "BSc, Electrical and Electronic Engineering",
+        "Pabna University of Science and Technology, Bangladesh"
+      ]
+    ],
+    "Honors": [
+      [
+        "2018–present",
+        "Funded graduate assistantships",
+        "Wayne State University (2021–present), Stevens Institute of Technology (2020–2021), Western Carolina University (2018–2020)"
+      ],
+      [
+        "Fall 2024",
+        "Graduate Dean’s List",
+        "Wayne State University"
+      ],
+      [
+        "2020",
+        "Best Paper Award",
+        "ICONCS"
+      ]
+    ]
+  },
+  "skills": {
+    "Security": "Slither, Mythril, Echidna, Foundry fuzzing, static analysis, EVM internals, ZK circuits",
+    "AI": "LLM agents, RAG, LangChain, PyTorch, Transformers, GNNs, CodeBERT, local model serving",
+    "Languages": "Python, Rust, Solidity, TypeScript, JavaScript, Java, SQL",
+    "Systems": "Linux, Docker, self-hosted infrastructure, reverse proxies, FastAPI, BGP simulation"
+  },
+  "certificates": [
+    {
+      "name": "Blockchain Specialization",
+      "issuer": "University at Buffalo",
+      "date": "Sep 22, 2025",
+      "verify": "https://coursera.org/verify/specialization/C81LICG1EW61",
+      "pdf": "image/Blockchain.pdf",
+      "image": "image/Blockchain.webp",
+      "topic": "Blockchain"
+    },
+    {
+      "name": "Solidity Mastery",
+      "issuer": "Coursera",
+      "date": "Sep 17, 2025",
+      "verify": "https://coursera.org/verify/specialization/1HQ51QY9ROYB",
+      "pdf": "image/Solidity-Mastery.pdf",
+      "image": "image/Solidity-Mastery.webp",
+      "topic": "Blockchain"
+    },
+    {
+      "name": "Deep Learning Specialization",
+      "issuer": "DeepLearning.AI",
+      "date": "Sep 20, 2025",
+      "verify": "https://coursera.org/verify/specialization/BD0OBT5JSQ0I",
+      "pdf": "image/Deep-Learning.pdf",
+      "image": "image/Deep-Learning.webp",
+      "topic": "AI & data science"
+    },
+    {
+      "name": "Machine Learning Specialization",
+      "issuer": "DeepLearning.AI and Stanford Online",
+      "date": "Sep 21, 2025",
+      "verify": "https://coursera.org/verify/specialization/Z8RYHP465AOR",
+      "pdf": "image/Machine-Learning.pdf",
+      "image": "image/Machine-Learning.webp",
+      "topic": "AI & data science"
+    },
+    {
+      "name": "IBM Data Science",
+      "issuer": "IBM",
+      "date": "Sep 15, 2025",
+      "verify": "https://coursera.org/verify/professional-cert/UE0V51WLHSGU",
+      "pdf": "image/IBM-Data-Science.pdf",
+      "image": "image/IBM-Data-Science.webp",
+      "topic": "AI & data science"
+    },
+    {
+      "name": "Finance & Quantitative Modeling",
+      "issuer": "Wharton Online",
+      "date": "Jan 12, 2026",
+      "verify": "https://coursera.org/verify/specialization/2WR7Q4FRWMXI",
+      "pdf": "image/Finance-Quantitative-Modeling.pdf",
+      "image": "image/Finance-Quantitative-Modeling.webp",
+      "topic": "Finance"
+    }
+  ]
+}

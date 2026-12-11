@@ -1,0 +1,104 @@
+% General résumé for the website: blockchain & smart contract security,
+% network security, LLM & AI security, and system architecture.
+% Build: latexmk -pdf -outdir=../documents -jobname=anik-tahabilder-resume resume.tex
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.5in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor,enumitem,titlesec}
+\usepackage[hidelinks]{hyperref}
+\definecolor{navy}{HTML}{15263D}
+\definecolor{accent}{HTML}{315C9C}
+\definecolor{muted}{HTML}{53647A}
+\hypersetup{pdftitle={Anik Tahabilder - Resume},pdfauthor={Anik Tahabilder}}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\titleformat{\section}{\color{navy}\bfseries\large}{}{0pt}{}[\vspace{-6pt}{\color{accent!40}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,label={\color{accent}\textbullet}}
+\newcommand{\role}[3]{\textbf{#1}\enspace{\color{muted}#2}\hfill{\color{muted}#3}\par}
+\newcommand{\link}[2]{\href{#1}{\color{accent}#2}}
+\begin{document}
+
+%----- Header -----
+{\huge\bfseries\color{navy} Anik Tahabilder}\par\vspace{2pt}
+{\large Security Researcher \,·\, Blockchain, Network \& AI Security}\par\vspace{1pt}
+{\small\color{muted} Computer Science PhD Candidate, Wayne State University \,|\, Detroit, Michigan, USA}\par\vspace{2pt}
+{\small
+\link{mailto:tahabilderanik@gmail.com}{tahabilderanik@gmail.com} \,|\,
+\link{https://tahabilder.com/}{tahabilder.com} \,|\,
+\link{https://github.com/atahabilder1}{github.com/atahabilder1} \,|\,
+\link{https://www.linkedin.com/in/tahabilder/}{linkedin.com/in/tahabilder} \,|\,
+\link{https://scholar.google.com/citations?user=RzSbIO4AAAAJ}{Google Scholar}}
+
+%----- Summary -----
+\section{Summary}
+{\small PhD researcher building security tools across three layers: smart contracts and zero-knowledge verifiers, internet routing (BGP),
+and LLM agents for security analysis. I design systems end to end, from consensus protocols and static analyzers to self-hosted LLM infrastructure.}
+
+%----- Expertise -----
+\section{Technical Expertise}
+{\small
+\begin{tabular}{@{}p{1.5in}p{5.8in}@{}}
+\textbf{Blockchain security} & Solidity, EVM, Foundry, Hardhat, Slither, Mythril, Echidna, ZK verifiers (Circom, RISC Zero), DeFi \\
+\textbf{Network security} & BGP routing, RPKI route validation, hijack and leak detection, permissioned blockchains, consensus \\
+\textbf{LLM \& AI security} & LLM agents, tool orchestration, RAG, LangChain, PyTorch, Transformers, CodeBERT, GNNs \\
+\textbf{Architecture \& infra} & Self-hosted GPU servers, local model serving, Docker, Linux, FastAPI, Qdrant vector search \\
+\textbf{Languages} & Python, Solidity, Rust, TypeScript, JavaScript, Java, SQL \\
+\end{tabular}}
+
+%----- Experience -----
+\section{Research Experience}
+{\small
+\role{PhD Researcher, Big Data Research Lab}{Wayne State University}{Sep 2021 -- Present}
+\begin{itemize}
+\item Lead \textbf{ActorAI}, a human-in-the-loop smart contract auditing framework that combines static analysis (Slither, Mythril) with specialist LLM agents; built the pipeline over \textbf{500+} professional audit reports.
+\item Trained deep learning models that classify smart contract vulnerabilities with \textbf{85\%+} accuracy, used to pre-screen code before manual audit.
+\item First author of \textbf{ZKScan}, a static analyzer for smart contracts that verify zero-knowledge proofs on chain (IEEE AIBThings 2026).
+\item Built \textbf{Triton}, which fuses static, dynamic and semantic program representations to classify Solidity vulnerabilities.
+\end{itemize}
+\vspace{3pt}
+\role{Researcher, NIDS Lab}{Wayne State University}{Sep 2024 -- Present}
+\begin{itemize}
+\item Designed the consensus mechanism and smart contracts for \textbf{BGP-Sentry}, a permissioned blockchain whose validators record and check BGP route announcements to detect hijacks and leaks.
+\end{itemize}
+\vspace{3pt}
+\role{Graduate Research Assistant}{Stevens Institute of Technology: machine learning and data analysis}{2020 -- 2021}}
+
+%----- Projects -----
+\section{Selected Projects}
+{\small
+\begin{itemize}
+\item \textbf{AuditAgent} (\link{https://github.com/atahabilder1/AuditAgent}{GitHub}, live demo): multi-agent system that runs static analyzers in parallel and uses LLM reasoning to produce risk-scored, developer-readable audit reports.
+\item \textbf{HackTheDeFi} (\link{https://hackthedefi.tahabilder.com/}{live site}): hacking range I built for our graduate smart contract security course, where students exploit deliberately vulnerable DeFi protocols.
+\item \textbf{DocuMind} (\link{https://github.com/atahabilder1/DocuMind}{GitHub}, live demo): multi-modal RAG agent that indexes PDFs and images and answers questions grounded in retrieved passages, served through FastAPI.
+\item \textbf{Self-hosted infrastructure}: run my tools as live demos on my own GPU servers with local LLM serving.
+\end{itemize}}
+
+%----- Publications -----
+\section{Selected Publications}
+{\footnotesize
+\begin{itemize}
+\item \textbf{A. Tahabilder}, M. M. Imran, C. Bai, Q. Zhu, S. Lu. \link{https://doi.org/10.1109/AIBThings71029.2026.11771470}{ZKScan: A Static Analyzer for Smart Contract Based Zero-Knowledge Proof Verifiers on Blockchains}. \emph{IEEE AIBThings}, 2026.
+\item M. M. Imran, \textbf{A. Tahabilder}, C. Bai, Q. Zhu, S. Lu. \link{https://doi.org/10.1109/AIBThings71029.2026.11771411}{PrivGas: A Privacy-Preserving Gas Sponsorship Protocol for Blockchain Stealth Addresses}. \emph{IEEE AIBThings}, 2026.
+\item M. M. Imran, \textbf{A. Tahabilder}, C. Bai, Q. Zhu, S. Lu. Pre-Authorization Screening of EIP-7702 Account Delegation in Ethereum. \emph{Under review.}
+\end{itemize}
+{\color{muted}33 papers in total, cited 400+ times (h-index 12); full list on \link{https://tahabilder.com/\#publications}{tahabilder.com}.}}
+
+%----- Teaching -----
+\section{Teaching}
+{\small \textbf{Instructor of record}, Wayne State: CSC 4710 Database Management Systems (Summer 2025), CSC 3020 Java Programming (2022). \textbf{Graduate teaching assistant}, Wayne State and Western Carolina University (2018 -- present).}
+
+%----- Education -----
+\section{Education}
+{\small
+\role{PhD and MS, Computer Science}{Wayne State University (GPA 3.93/4.00; MS completed 2024)}{2021 -- Present}
+\role{MS, Technology}{Western Carolina University (GPA 4.00/4.00)}{2018 -- 2020}
+\role{BSc, Electrical and Electronic Engineering}{Pabna University of Science and Technology, Bangladesh}{2012 -- 2016}}
+
+%----- Honors -----
+\section{Honors \& Certifications}
+{\small Graduate Dean's List (Fall 2024) \,·\, Best Paper Award, ICONCS (2020) \,·\, Certificates: Blockchain (Univ. at Buffalo), Solidity Mastery, Deep Learning, Machine Learning (Stanford), IBM Data Science, Wharton Quantitative Modeling}
+
+\end{document}
