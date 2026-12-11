@@ -23,6 +23,10 @@
 :root {
   --paper: #ffffff;
   --wash: #f5f6f8;
+  --tint-blue: #f2f6fc;
+  --tint-gray: #f4f5f7;
+  --tint-mint: #f1f7f4;
+  --tint-lilac: #f6f4fb;
   --ink: #15171c;
   --ink-2: #4f5562;      /* 7.4:1 on white */
   --ink-3: #646a78;      /* 5.4:1 on white, 5.0:1 on wash */
@@ -86,7 +90,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .nav-toggle { display: none; }
 
 /* ---------- First row: profile left, about and news right ---------- */
-.top { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: clamp(40px, 5vw, 96px); align-items: start; padding-top: clamp(36px, 4vw, 64px); }
+.top { display: grid; grid-template-columns: minmax(250px, 280px) minmax(0, 1fr); gap: clamp(40px, 5vw, 96px); align-items: start; padding-top: clamp(36px, 4vw, 64px); }
 .photo3d { position: relative; perspective: 900px; --rx: 0deg; --ry: 0deg; --gx: 50%; --gy: 50%; --sx: 0px; --sy: 18px; }
 .portrait { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; border-radius: 8px; filter: saturate(0.92); display: block;
   transform: rotateX(var(--rx)) rotateY(var(--ry)); transform-style: preserve-3d;
@@ -236,3 +240,16 @@ details > summary:hover { color: var(--accent-hover); }
 .about p, .thread p, #contact > p {
   text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap;
 }
+
+/* Light section bands: full-width tint behind the centred content */
+#research, #projects, .cols, #contact { --band: transparent; border-image: conic-gradient(var(--band) 0 0) fill 0 / 0 / 0 100vw; padding-block: clamp(44px, 5vw, 64px); }
+#research { --band: var(--tint-blue); margin-top: clamp(48px, 5vw, 72px); }
+#projects { --band: var(--tint-gray); }
+.cols { --band: var(--tint-mint); margin-top: clamp(48px, 5vw, 72px); }
+.cols > .section { padding-top: 0; }
+#contact { --band: var(--tint-lilac); }
+#publications { padding-bottom: 8px; }
+.site-foot { margin-top: 0; }
+.plist > li { background: #fff; }
+
+@media (min-width: 861px) { .photo3d { max-width: 220px; } }
