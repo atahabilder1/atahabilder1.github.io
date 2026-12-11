@@ -171,6 +171,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .venue { font-size: var(--step--1); color: var(--ink-3); padding-top: 0.1em; font-variant-numeric: tabular-nums; }
 .pubs b { color: var(--ink); font-weight: 650; }
 .pubs i { color: var(--ink); }
+.pubs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 4vw, 64px); }
+.pubs > li { grid-template-columns: 6.5rem minmax(0, 1fr); padding: 10px 0; }
+.pub { display: flex; flex-direction: column; gap: 2px; }
+.pt { color: var(--ink); font-weight: 600; font-size: 1rem; line-height: 1.4; }
+.pa { font-size: var(--step--1); }
+.pv { font-size: var(--step--1); color: var(--ink-3); font-style: italic; }
+@media (max-width: 1100px) { .pubs { grid-template-columns: 1fr; } }
 details > summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 0.9375rem; padding: 8px 0; width: fit-content; }
 details > summary:hover { color: var(--accent-hover); }
 .pub-more { margin-top: 4px; }
@@ -226,6 +233,6 @@ details > summary:hover { color: var(--accent-hover); }
 #projects > .note:last-of-type { margin-top: 16px; }
 
 /* Justified text: paragraphs share one right edge; hyphenation keeps word gaps even */
-.about p, .thread p, .pubs > li > span:last-child, #contact > p {
+.about p, .thread p, #contact > p {
   text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap;
 }
