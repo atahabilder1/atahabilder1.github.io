@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" href="image/favicon.png">
   <link rel="apple-touch-icon" href="image/favicon.png">
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/home.css?v=2">
+  <link rel="stylesheet" href="css/home.css?v=4">
 
   <script type="application/ld+json">
   {
@@ -62,15 +62,15 @@
   <div class="wrap">
     <a class="wordmark" href="#top">Anik Tahabilder</a>
     <nav class="site-nav" id="site-nav" aria-label="Sections">
-      <a href="#work">Work</a>
+      <a href="#news">News</a>
       <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
       <a href="/blog/">Blog</a>
       <!-- CV: drop the PDF at cv/Anik-Tahabilder-CV.pdf -->
       <a href="cv/Anik-Tahabilder-CV.pdf">CV</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <a class="head-email" href="#contact">Contact</a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
   </div>
 </header>
@@ -78,294 +78,308 @@
 <main id="main" class="wrap">
 
   <section class="intro" aria-labelledby="name">
-    <div>
+    <img class="portrait" src="image/anik_photo.jpg" width="800" height="800" alt="Portrait of Anik Tahabilder">
+    <div class="ident">
       <h1 id="name">Anik Tahabilder</h1>
-      <p class="role"><span class="nowrap">Blockchain &amp; Smart Contract Security</span><span class="nowrap">Agentic AI &amp; Vulnerability Detection</span><span class="nowrap">Infrastructure Security</span></p>
-      <p class="affil">PhD Candidate @ Wayne State</p>
-      <div class="bio">
-        <p class="lede">I build AI agents and point them at hard problems, mostly finding bugs in smart contracts before someone else does.</p>
-        <p>I'm a PhD candidate in Computer Science at <a href="https://wayne.edu/">Wayne State University</a>, in the <a href="https://bigdataworkflow.weebly.com/">Big Data Research Lab</a> with Prof. Shiyong Lu. My research trains models and LLM agents to audit Solidity code; a second project uses a permissioned blockchain to secure internet routing. Most of my tools run on a server I maintain, so you can <a href="https://demos.tahabilder.com/">try them</a> instead of reading about them.</p>
-      </div>
-      <div class="links">
-        <a class="btn" href="mailto:tahabilderanik@gmail.com">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="1.5"/><path d="m3 5.5 7 5.5 7-5.5"/></svg>
-          Email me
-        </a>
-        <a href="https://www.linkedin.com/in/tahabilder/">LinkedIn</a>
-        <a href="cv/Anik-Tahabilder-CV.pdf">CV (PDF)</a>
-        <a href="https://github.com/atahabilder1">GitHub</a>
+      <p class="affil">PhD Candidate, Computer Science<br><a href="https://wayne.edu/">Wayne State University</a>, Detroit</p>
+      <p class="contact-row">
+        <a href="mailto:tahabilderanik@gmail.com">tahabilderanik@gmail.com</a>
+        <button type="button" class="copy" data-copy="tahabilderanik@gmail.com">Copy</button>
+      </p>
+      <p class="links">
+        <a href="cv/Anik-Tahabilder-CV.pdf">CV</a>
         <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ&amp;hl=en">Google Scholar</a>
-      </div>
-      <p class="address"><span id="addr">tahabilderanik@gmail.com</span><button type="button" class="copy" data-copy="tahabilderanik@gmail.com" aria-describedby="addr">Copy</button></p>
+        <a href="https://github.com/atahabilder1">GitHub</a>
+        <a href="https://www.linkedin.com/in/tahabilder/">LinkedIn</a>
+        <a href="https://orcid.org/0000-0002-9555-6727">ORCID</a>
+      </p>
     </div>
-    <figure class="portrait">
-      <img src="image/anik_photo.jpg" width="800" height="800" alt="Portrait of Anik Tahabilder">
-    </figure>
   </section>
 
-  <section class="latest" aria-labelledby="latest-h">
-    <h2 id="latest-h">Latest</h2>
-    <p><span class="date">Nov 2026</span><a href="#hackthedefi">HackTheDeFi</a>, my hacking range for a graduate smart contract security course, is live.</p>
-    <p><span class="date">Sep 2026</span>Two blockchain security papers at IEEE AIBThings: <a href="#papers">ZKScan and PrivGas</a>.</p>
+  <section class="about" aria-label="About">
+    <p>I build AI agents and point them at hard problems, mostly finding bugs in smart contracts before someone else does.</p>
+    <p>I'm a PhD candidate in the <a href="https://bigdataworkflow.weebly.com/">Big Data Research Lab</a> at Wayne State University, advised by Prof. Shiyong Lu. My research trains models and LLM agents to audit Solidity code, and a second project uses a permissioned blockchain to secure internet routing.</p>
+    <p class="interests"><b>Research interests:</b> blockchain and smart contract security, agentic AI for vulnerability detection, and infrastructure security.</p>
   </section>
 
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="section-head">
-      <h2 id="work-h">AI that audits smart contracts</h2>
-      <p>My PhD research and the tools built around it. We built a pipeline over 500+ professional security audit reports, and our deep learning detectors reach above 85% accuracy on vulnerability classification.</p>
-    </div>
-    <ul class="projects">
-      <li id="actorai">
-        <span class="date">2025</span>
-        <div class="body">
-          <h3><a href="github-projects/actor.html">ActorAI</a></h3>
-          <p>Human-in-the-loop, multi-agent auditing. Slither runs first, specialist LLM agents (reentrancy, overflow, access control, logic bugs) review the code, and a person signs off. Output: an audit report with severity ratings, generated Foundry fuzz tests, and fix suggestions.</p>
-          <p class="stack">LangChain, GPT-4, Slither, Foundry, Python</p>
-          <div class="go"><a href="https://github.com/atahabilder1/Actor">Code</a></div>
-        </div>
-      </li>
-      <li id="auditagent">
-        <span class="date">2024–25</span>
-        <div class="body">
-          <h3><a href="github-projects/audit-agent.html">AuditAgent</a></h3>
-          <p>Paste a Solidity contract and get a findings report. Slither and Mythril run first, then an LLM explains each finding in plain language and suggests a fix.</p>
-          <p class="stack">Slither, Mythril, LangChain, local LLM (qwen2.5), Web3.py</p>
-          <div class="go"><a class="live" href="https://auditagent.tahabilder.com/">Live demo</a><a href="https://github.com/atahabilder1/AuditAgent">Code</a></div>
-        </div>
-        <a class="shot" href="https://auditagent.tahabilder.com/" tabindex="-1" aria-hidden="true"><img src="image/demos/auditagent.webp?v=2" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
-      </li>
-      <li id="triton">
-        <span class="date">2025–26</span>
-        <div class="body">
-          <h3><a href="github-projects/triton.html">Triton</a></h3>
-          <p>Vulnerability detection from three views of a contract at once: static (Slither and a program dependence graph), dynamic (Mythril) and semantic (CodeBERT), fused with graph attention and LSTM layers. Covers eight vulnerability types.</p>
-          <p class="stack">PyTorch, GAT, LSTM, CodeBERT, Slither, Mythril</p>
-          <div class="go"><a href="https://github.com/atahabilder1/Triton">Code</a></div>
-        </div>
-      </li>
-      <li id="audit-tools">
-        <span class="date">2025</span>
-        <div class="body">
-          <h3><a href="github-projects/smart-contract-audit-tools.html">Audit Tools Evaluation</a></h3>
-          <p>A benchmark of how often Slither, Mythril, and Oyente catch known bugs, and how often they cry wolf.</p>
-          <p class="stack">Benchmarking, false-positive analysis</p>
-          <div class="go"><a href="https://github.com/atahabilder1/SmartContractAuditToolsEvaluation">Code</a></div>
-        </div>
-      </li>
-      <li id="hackthedefi">
-        <span class="date">2026</span>
-        <div class="body">
-          <h3>HackTheDeFi</h3>
-          <p>A hacking range for a graduate smart contract security course. Students attack deliberately vulnerable contracts on a private chain, each against their own vault, with an in-browser exploit lab and a leaderboard.</p>
-          <p class="stack">Solidity, Foundry / Anvil, React, Node.js, RPC gateway</p>
-          <div class="go"><a class="live" href="https://hackthedefi.tahabilder.com/">Live demo</a></div>
-        </div>
-        <a class="shot" href="https://hackthedefi.tahabilder.com/" tabindex="-1" aria-hidden="true"><img src="image/demos/hackthedefi.webp?v=2" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
-      </li>
-    </ul>
-  </section>
-
-  <section class="section" id="agents" aria-labelledby="agents-h">
-    <div class="section-head">
-      <h2 id="agents-h">Other AI agents I've built</h2>
-      <p>LLM tools built end to end, from retrieval and tool use to a real deployment.</p>
-    </div>
-    <ul class="projects">
-      <li>
-        <span class="date">2024–25</span>
-        <div class="body">
-          <h3><a href="github-projects/research-pilot.html">Research Pilot</a></h3>
-          <p>An agent for literature work: it searches arXiv and Semantic Scholar, pulls and indexes the PDFs, and drafts a review with citations.</p>
-          <p class="stack">RAG, LangChain, sentence-transformers, vector DB, GPU embeddings</p>
-          <div class="go"><a class="live" href="https://research-pilot.tahabilder.com/">Live demo</a><a href="https://github.com/atahabilder1/Research-pilot">Code</a></div>
-        </div>
-      </li>
-      <li>
-        <span class="date">2024</span>
-        <div class="body">
-          <h3><a href="github-projects/documind.html">DocuMind</a></h3>
-          <p>Ask questions about your own documents, privately. It extracts, embeds and retrieves the relevant passages before the model answers.</p>
-          <p class="stack">FastAPI, RAG, nomic-embed, Llama 3.1</p>
-          <div class="go"><a class="live" href="https://documind.tahabilder.com/">Live demo</a><a href="https://github.com/atahabilder1/DocuMind">Code</a></div>
-        </div>
-        <a class="shot" href="https://documind.tahabilder.com/" tabindex="-1" aria-hidden="true"><img src="image/demos/documind.webp?v=2" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
-      </li>
-      <li>
-        <span class="date"></span>
-        <div class="body">
-          <h3>PDFRedact</h3>
-          <p>Finds personal information in a PDF, lets you review every hit, then removes it for real rather than drawing black boxes over text that is still there. A local LLM finds names and addresses, so documents never leave the server.</p>
-          <p class="stack">FastAPI, PyMuPDF, qwen2.5 on a local GPU</p>
-          <div class="go"><a class="live" href="https://pdfredact.tahabilder.com/">Live demo</a></div>
-        </div>
-      </li>
-      <li>
-        <span class="date">2026</span>
-        <div class="body">
-          <h3>Meantime</h3>
-          <p>Turns a research paper into a two-host podcast episode: a model writes the script, text-to-speech performs it.</p>
-          <p class="stack">FastAPI, Gemma 3, Piper TTS</p>
-          <div class="go"><a class="live" href="https://meantime.tahabilder.com/">Live demo</a></div>
-        </div>
-        <a class="shot" href="https://meantime.tahabilder.com/" tabindex="-1" aria-hidden="true"><img src="image/demos/meantime.webp?v=2" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
-      </li>
-      <li>
-        <span class="date"></span>
-        <div class="body">
-          <h3><a href="github-projects/resumebuilder.html">ResumeBuilder</a></h3>
-          <p>An LLM-powered resume assistant that generates tailored cover letters and professional PDFs.</p>
-        </div>
-      </li>
+  <section class="section" id="news" aria-labelledby="news-h">
+    <h2 id="news-h">News</h2>
+    <ul class="dated">
+      <li><span class="date">Nov 2026</span><span>Launched HackTheDeFi, a hacking range for my graduate smart contract security course.</span></li>
+      <li><span class="date">Sep 2026</span><span>Two papers at IEEE AIBThings 2026: ZKScan and PrivGas.</span></li>
+      <li><span class="date">Summer 2025</span><span>Taught CSC 4710, Database Systems, as instructor of record.</span></li>
+      <li><span class="date">Fall 2024</span><span>MS in Computer Science, Wayne State; named to the Graduate Dean's List.</span></li>
+      <li><span class="date">Sep 2024</span><span>Started BGP-Sentry at the NIDS Lab.</span></li>
     </ul>
   </section>
 
   <section class="section" id="research" aria-labelledby="research-h">
-    <div class="section-head">
-      <h2 id="research-h">Research and publications</h2>
-      <p>Full list on <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+    <h2 id="research-h">Research</h2>
+    <article class="thread">
+      <h3>AI for smart contract auditing</h3>
+      <p class="meta">Big Data Research Lab, Wayne State, 2021 – now</p>
+      <p>An AI-assisted audit framework for Solidity. We built a pipeline over 500+ professional security audit reports and train detectors for reentrancy, access-control and arithmetic bugs from ASTs and control-flow graphs (Tree-sitter, Slither). Our deep learning models reach above 85% accuracy on vulnerability classification. Tools from this work: <a href="#actorai">ActorAI</a>, <a href="#auditagent">AuditAgent</a>, <a href="#triton">Triton</a> and <a href="#audit-tools">Audit Tools Evaluation</a>.</p>
+    </article>
+    <article class="thread">
+      <h3>Blockchain for routing security</h3>
+      <p class="meta">NIDS Lab, 2024 – now</p>
+      <p>A permissioned blockchain for internet routing. I designed the consensus and smart contracts of <a href="#bgp-sentry">BGP-Sentry</a> for logging BGP announcements, a proof-of-announcement protocol, token-based staking, and AS-level graph models for spotting route hijacks.</p>
+    </article>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <form class="finder" role="search" action="#projects">
+      <label for="proj-q">Search 23 projects by keyword</label>
+      <div class="finder-row">
+        <input id="proj-q" type="search" placeholder="e.g. Solidity, LLM agents, zero-knowledge" autocomplete="off" spellcheck="false">
+        <button type="button" class="clear-q" hidden>Clear</button>
+      </div>
+      <p class="finder-status" aria-live="polite">23 projects. Select a topic under any project to find related ones.</p>
+    </form>
+    <div class="pgroup">
+      <h3 class="sub">Smart contract security</h3>
+      <p class="note">Tools from my PhD research on AI-assisted auditing.</p>
+      <ul class="plist">
+        <li id="actorai" data-tags="llm agents multi-agent smart contract audit solidity slither foundry fuzzing">
+          <h4><a href="github-projects/actor.html">ActorAI</a> <a class="gh" href="https://github.com/atahabilder1/Actor" aria-label="ActorAI source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Human-in-the-loop, multi-agent auditing. Specialist LLM agents review the code after Slither, a person signs off, and the output is an audit report with severity ratings, Foundry fuzz tests and fix suggestions.</p>
+          <p class="tags" aria-label="Topics"><button type="button">LLM agents</button><button type="button">Multi-agent</button><button type="button">Smart contract audit</button><button type="button">Solidity</button><button type="button">Slither</button><button type="button">Foundry</button><button type="button">Fuzzing</button></p>
+        </li>
+        <li id="auditagent" data-tags="llm smart contract audit solidity static analysis slither mythril">
+          <h4><a href="github-projects/audit-agent.html">AuditAgent</a> <a class="gh" href="https://github.com/atahabilder1/AuditAgent" aria-label="AuditAgent source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Paste a Solidity contract and get a findings report: Slither and Mythril run first, then an LLM explains each finding in plain language and suggests a fix.</p>
+          <p class="tags" aria-label="Topics"><button type="button">LLM</button><button type="button">Smart contract audit</button><button type="button">Solidity</button><button type="button">Static analysis</button><button type="button">Slither</button><button type="button">Mythril</button></p>
+        </li>
+        <li id="triton" data-tags="deep learning graph neural networks codebert vulnerability detection solidity">
+          <h4><a href="github-projects/triton.html">Triton</a> <a class="gh" href="https://github.com/atahabilder1/Triton" aria-label="Triton source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Vulnerability detection that fuses static (Slither, program dependence graphs), dynamic (Mythril) and semantic (CodeBERT) views of a contract with graph attention and LSTM layers. Covers eight vulnerability types.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Deep learning</button><button type="button">Graph neural networks</button><button type="button">CodeBERT</button><button type="button">Vulnerability detection</button><button type="button">Solidity</button></p>
+        </li>
+        <li id="audit-tools" data-tags="benchmark static analysis false positives slither mythril">
+          <h4><a href="github-projects/smart-contract-audit-tools.html">Audit Tools Evaluation</a> <a class="gh" href="https://github.com/atahabilder1/SmartContractAuditToolsEvaluation" aria-label="Audit Tools Evaluation source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>A benchmark of how often Slither, Mythril and Oyente catch known bugs, and how often they cry wolf.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Benchmark</button><button type="button">Static analysis</button><button type="button">False positives</button><button type="button">Slither</button><button type="button">Mythril</button></p>
+        </li>
+        <li id="hackthedefi" data-tags="ctf defi exploits solidity foundry teaching">
+          <h4>HackTheDeFi</h4>
+          <p>A hacking range for a graduate smart contract security course: students attack deliberately vulnerable contracts on a private chain, each against their own vault, with an exploit lab and a leaderboard.</p>
+          <p class="tags" aria-label="Topics"><button type="button">CTF</button><button type="button">DeFi exploits</button><button type="button">Solidity</button><button type="button">Foundry</button><button type="button">Teaching</button></p>
+        </li>
+        <li id="4naly3er" data-tags="static analysis solidity smart contract audit">
+          <h4><a href="github-projects/4naly3er.html">4naly3er</a></h4>
+          <p>Enhanced static analysis for smart contract vulnerabilities.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Static analysis</button><button type="button">Solidity</button><button type="button">Smart contract audit</button></p>
+        </li>
+        <li id="awesome-sc" data-tags="knowledge base smart contract security">
+          <h4><a href="github-projects/awesome-smart-contract.html">Awesome Smart Contract Security</a></h4>
+          <p>A curated knowledge base of smart contract vulnerabilities, tools and audits.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Knowledge base</button><button type="button">Smart contract security</button></p>
+        </li>
+      </ul>
     </div>
-    <ul class="rows">
-      <li><span class="date">2021 – now</span><div><h3>AI for smart contract auditing <span class="where">Big Data Research Lab, Wayne State</span></h3><p>I lead work on an AI-assisted audit framework for Solidity: detectors for reentrancy, access-control and arithmetic bugs that use ASTs and control-flow graphs (Tree-sitter, Slither) as features. <a href="#actorai">ActorAI</a> and <a href="#triton">Triton</a> come out of this work.</p></div></li>
-      <li id="bgp-sentry"><span class="date">2024 – now</span><div><h3>Blockchain for routing security <span class="where">NIDS Lab</span></h3><p>BGP-Sentry is a permissioned blockchain for internet routing. I designed its consensus and smart contracts for logging BGP announcements, a proof-of-announcement protocol, token-based staking, and AS-level graph models for spotting route hijacks.</p><div class="go"><a href="https://github.com/atahabilder1/BGP-Sentry">Code</a><a href="github-projects/bgp-sentry.html">Overview</a></div></div></li>
-    </ul>
+    <div class="pgroup">
+      <h3 class="sub">Network and infrastructure security</h3>
+      <ul class="plist">
+        <li id="bgp-sentry" data-tags="bgp routing security rpki blockchain consensus python">
+          <h4><a href="github-projects/bgp-sentry.html">BGP-Sentry</a> <a class="gh" href="https://github.com/atahabilder1/BGP-Sentry" aria-label="BGP-Sentry source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>A permissioned blockchain that logs BGP route announcements and checks them with a reputation-based consensus, to catch route hijacks.</p>
+          <p class="tags" aria-label="Topics"><button type="button">BGP</button><button type="button">Routing security</button><button type="button">RPKI</button><button type="button">Blockchain consensus</button><button type="button">Python</button></p>
+        </li>
+        <li id="cryptohound" data-tags="blockchain forensics anti-money laundering zero-knowledge rust">
+          <h4><a href="github-projects/cryptohound.html">CryptoHound</a> <a class="gh" href="https://github.com/atahabilder1/CryptoHound" aria-label="CryptoHound source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Detects wash trading and laundering patterns on NEAR, and proves each detection with a zero-knowledge proof so others can verify it.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Blockchain forensics</button><button type="button">Anti-money laundering</button><button type="button">Zero-knowledge</button><button type="button">Rust</button></p>
+        </li>
+        <li id="enclaveml" data-tags="zero-knowledge verifiable computation distributed ml rust gpu">
+          <h4><a href="github-projects/enclaveml.html">EnclaveML</a> <a class="gh" href="https://github.com/atahabilder1/EnclaveML" aria-label="EnclaveML source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Distributed ML inference in Rust: work is split across GPU nodes, and each result comes with a zero-knowledge proof the aggregator verifies.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Zero-knowledge</button><button type="button">Verifiable computation</button><button type="button">Distributed ML</button><button type="button">Rust</button><button type="button">GPU</button></p>
+        </li>
+        <li id="quic" data-tags="networking quic protocols">
+          <h4><a href="github-projects/quic-protocol.html">QUIC Protocol Tutorial</a></h4>
+          <p>An educational simulation of QUIC connection migration.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Networking</button><button type="button">QUIC</button><button type="button">Protocols</button></p>
+        </li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <h3 class="sub">AI agents and LLM tools</h3>
+      <ul class="plist">
+        <li id="research-pilot" data-tags="llm agents rag langchain literature review">
+          <h4><a href="github-projects/research-pilot.html">Research Pilot</a> <a class="gh" href="https://github.com/atahabilder1/Research-pilot" aria-label="Research Pilot source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>An agent for literature work: it searches arXiv and Semantic Scholar, indexes the PDFs, and drafts a review with citations.</p>
+          <p class="tags" aria-label="Topics"><button type="button">LLM agents</button><button type="button">RAG</button><button type="button">LangChain</button><button type="button">Literature review</button></p>
+        </li>
+        <li id="documind" data-tags="rag llm document qa fastapi">
+          <h4><a href="github-projects/documind.html">DocuMind</a> <a class="gh" href="https://github.com/atahabilder1/DocuMind" aria-label="DocuMind source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Private question answering over your own documents: it extracts, embeds and retrieves passages before the model answers.</p>
+          <p class="tags" aria-label="Topics"><button type="button">RAG</button><button type="button">LLM</button><button type="button">Document QA</button><button type="button">FastAPI</button></p>
+        </li>
+        <li id="pdfredact" data-tags="privacy pii redaction local llm">
+          <h4>PDFRedact</h4>
+          <p>Finds personal information in a PDF with a local LLM and removes it for real, rather than drawing black boxes over text that is still there.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Privacy</button><button type="button">PII redaction</button><button type="button">Local LLM</button></p>
+        </li>
+        <li id="meantime" data-tags="llm text-to-speech">
+          <h4>Meantime</h4>
+          <p>Turns a research paper into a two-host podcast episode: a model writes the script, text-to-speech performs it.</p>
+          <p class="tags" aria-label="Topics"><button type="button">LLM</button><button type="button">Text-to-speech</button></p>
+        </li>
+        <li id="resumebuilder" data-tags="llm document generation">
+          <h4><a href="github-projects/resumebuilder.html">ResumeBuilder</a></h4>
+          <p>An LLM resume assistant that writes tailored cover letters and PDFs.</p>
+          <p class="tags" aria-label="Topics"><button type="button">LLM</button><button type="button">Document generation</button></p>
+        </li>
+      </ul>
+    </div>
+    <div class="pgroup">
+      <h3 class="sub">Blockchain applications</h3>
+      <p class="note">Contracts and wallets I built to understand the systems I audit.</p>
+      <ul class="plist">
+        <li id="trinity" data-tags="ethereum wallet cryptography stealth addresses">
+          <h4><a href="github-projects/trinity-wallet.html">Trinity Wallet</a> <a class="gh" href="https://github.com/atahabilder1/Trinity-wallet" aria-label="Trinity Wallet source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>An Ethereum wallet for desktop and mobile with encrypted key storage and stealth addresses (EIP-5564).</p>
+          <p class="tags" aria-label="Topics"><button type="button">Ethereum</button><button type="button">Wallet</button><button type="button">Cryptography</button><button type="button">Stealth addresses</button></p>
+        </li>
+        <li id="fortuna" data-tags="solidity zero-knowledge chainlink vrf circom">
+          <h4><a href="github-projects/fortuna-lottery.html">Fortuna Lottery</a> <a class="gh" href="https://github.com/atahabilder1/Fortuna-lottery" aria-label="Fortuna Lottery source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>A provably fair lottery: Chainlink VRF picks the winner, and Circom zero-knowledge circuits keep players private.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Solidity</button><button type="button">Zero-knowledge</button><button type="button">Chainlink VRF</button><button type="button">Circom</button></p>
+        </li>
+        <li id="deswift" data-tags="solana rust defi">
+          <h4><a href="github-projects/deswift.html">DeSwift</a> <a class="gh" href="https://github.com/atahabilder1/DeSwift" aria-label="DeSwift source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>Interbank lending on Solana, modelled on SWIFT and the Fed Funds market.</p>
+          <p class="tags" aria-label="Topics"><button type="button">Solana</button><button type="button">Rust</button><button type="button">DeFi</button></p>
+        </li>
+        <li id="royaltify" data-tags="nft solidity erc-721">
+          <h4><a href="github-projects/royaltify.html">Royaltify</a> <a class="gh" href="https://github.com/atahabilder1/Royaltify" aria-label="Royaltify source code on GitHub" title="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></h4>
+          <p>An NFT marketplace with on-chain royalties (ERC-721 + EIP-2981) and pull payments.</p>
+          <p class="tags" aria-label="Topics"><button type="button">NFT</button><button type="button">Solidity</button><button type="button">ERC-721</button></p>
+        </li>
+        <li id="flashx" data-tags="defi flash loans aave solidity">
+          <h4><a href="github-projects/flashx.html">FlashX</a></h4>
+          <p>A flash loan simulation on Aave V3.</p>
+          <p class="tags" aria-label="Topics"><button type="button">DeFi</button><button type="button">Flash loans</button><button type="button">Aave</button><button type="button">Solidity</button></p>
+        </li>
+        <li id="yieldlock" data-tags="defi staking erc-20 solidity">
+          <h4><a href="github-projects/yield-lock.html">YieldLock</a></h4>
+          <p>ERC-20 staking with rewards for long-term holders.</p>
+          <p class="tags" aria-label="Topics"><button type="button">DeFi</button><button type="button">Staking</button><button type="button">ERC-20</button><button type="button">Solidity</button></p>
+        </li>
+        <li id="depegscope" data-tags="defi risk stablecoins data analysis">
+          <h4><a href="github-projects/depegscope.html">DepegScope</a></h4>
+          <p>A framework for analysing how stablecoin depegs spread.</p>
+          <p class="tags" aria-label="Topics"><button type="button">DeFi risk</button><button type="button">Stablecoins</button><button type="button">Data analysis</button></p>
+        </li>
+      </ul>
+    </div>
+    <p class="note"><a href="https://github.com/atahabilder1?tab=repositories">All repositories on GitHub</a></p>
+    <p class="none" hidden>No projects match. Try a broader word, such as "Solidity" or "LLM".</p>
+  </section>
 
-    <div class="sub" id="papers"><h3>Blockchain security papers</h3></div>
+  <section class="section" id="publications" aria-labelledby="pub-h">
+    <h2 id="pub-h">Publications</h2>
+    <p class="note">Full list on <a href="https://scholar.google.com/citations?user=RzSbIO4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+    <h3 class="sub">Blockchain security</h3>
     <ol class="pubs">
-      <li><span class="date">2026</span><span><b>A. Tahabilder</b>, M. M. Imran, C. Bai, Q. Zhu, S. Lu. <i>ZKScan: A Static Analyzer for Smart Contract Based Zero-Knowledge Proof Verifiers on Blockchains.</i> IEEE AIBThings 2026.</span></li>
-      <li><span class="date">2026</span><span>M. M. Imran, <b>A. Tahabilder</b>, C. Bai, Q. Zhu, S. Lu. <i>PrivGas: A Privacy-Preserving Gas Sponsorship Protocol for Blockchain Stealth Addresses.</i> IEEE AIBThings 2026.</span></li>
-      <li><span class="date">Manuscript</span><span>M. M. Imran, <b>A. Tahabilder</b>, C. Bai, Q. Zhu, S. Lu. <i>Pre-Authorization Screening of EIP-7702 Account Delegation in Ethereum Blockchain under an Execution-Audited Adaptive Adversary.</i></span></li>
+      <li><span class="venue">AIBThings '26</span><span><b>A. Tahabilder</b>, M. M. Imran, C. Bai, Q. Zhu, S. Lu. <i>ZKScan: A Static Analyzer for Smart Contract Based Zero-Knowledge Proof Verifiers on Blockchains.</i> IEEE AIBThings 2026.</span></li>
+      <li><span class="venue">AIBThings '26</span><span>M. M. Imran, <b>A. Tahabilder</b>, C. Bai, Q. Zhu, S. Lu. <i>PrivGas: A Privacy-Preserving Gas Sponsorship Protocol for Blockchain Stealth Addresses.</i> IEEE AIBThings 2026.</span></li>
+      <li><span class="venue">Manuscript</span><span>M. M. Imran, <b>A. Tahabilder</b>, C. Bai, Q. Zhu, S. Lu. <i>Pre-Authorization Screening of EIP-7702 Account Delegation in Ethereum Blockchain under an Execution-Audited Adaptive Adversary.</i></span></li>
     </ol>
-
-    <div class="sub"><h3>Earlier work</h3><p>Machine learning, Bangla language processing, medical imaging and power systems.</p></div>
+    <h3 class="sub">Earlier work <span>machine learning, Bangla language processing, medical imaging and power systems</span></h3>
     <ol class="pubs">
-      <li><span class="date">2023</span><span>C. Bai, J. Liu, <b>A. Tahabilder</b>, M. M. Imran, S. Lu, D. Che. <i>A Generic Efficient Scientific Workflow Engine for the Optimizations of Run-Time Execution.</i> IEEE SSE 2023.</span></li>
-      <li><span class="date">2023</span><span>A. Al Mamun, P. P. Em, M. J. Hossen, B. Jahan, <b>A. Tahabilder</b>. <i>A Deep Learning Approach for Lane Marking Detection Applying Encode-Decode Instant Segmentation Network.</i> Heliyon 9(3), Elsevier.</span></li>
-      <li><span class="date">2023</span><span>N. J. Prottasha, <b>A. Tahabilder</b>, M. Kowsher, M. S. Mia, K. T. Kobra. <i>Short-Term Rainfall Prediction Using Supervised Machine Learning.</i> Advances in Technology Innovation 8(2).</span></li>
+      <li><span class="venue">2023</span><span>C. Bai, J. Liu, <b>A. Tahabilder</b>, M. M. Imran, S. Lu, D. Che. <i>A Generic Efficient Scientific Workflow Engine for the Optimizations of Run-Time Execution.</i> IEEE SSE 2023.</span></li>
+      <li><span class="venue">2023</span><span>A. Al Mamun, P. P. Em, M. J. Hossen, B. Jahan, <b>A. Tahabilder</b>. <i>A Deep Learning Approach for Lane Marking Detection Applying Encode-Decode Instant Segmentation Network.</i> Heliyon 9(3), Elsevier.</span></li>
+      <li><span class="venue">2023</span><span>N. J. Prottasha, <b>A. Tahabilder</b>, M. Kowsher, M. S. Mia, K. T. Kobra. <i>Short-Term Rainfall Prediction Using Supervised Machine Learning.</i> Advances in Technology Innovation 8(2).</span></li>
     </ol>
     <details class="pub-more">
-      <summary><span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 4.5 6 5.5-6 5.5"/></svg>Show 26 earlier papers, 2017–2022</span></summary>
+      <summary>Show 26 earlier papers, 2017–2022</summary>
       <ol class="pubs">
-        <li><span class="date">2022</span><span>A. A. Mamun, P. P. Em, J. Hossen, <b>A. Tahabilder</b>, B. Jahan. <i>A Comprehensive Review on Lane Marking Detection Using Deep Neural Networks.</i> Sensors 22(19), MDPI.</span></li>
-        <li><span class="date">2022</span><span>A. Musha, A. A. Mamun, <b>A. Tahabilder</b>, M. J. Hossen, B. Jahan, S. Ranjbari. <i>A Deep Learning Approach for COVID-19 and Pneumonia Detection from Chest X-ray Images.</i> IJECE 12(4).</span></li>
-        <li><span class="date">2022</span><span>A. Al Mamun, P. P. Em, M. J. Hossen, <b>A. Tahabilder</b>, B. Jahan. <i>Efficient Lane Marking Detection Using Deep Learning Technique with Differential and Cross-Entropy Loss.</i> IJECE 12(4).</span></li>
-        <li><span class="date">2022</span><span>A. Al Mamun, M. J. Hossen, <b>A. Tahabilder</b>, A. Musha, R. Hasnat, S. K. Saha. <i>Acute Lymphoblastic Leukemia Detection Approach Using Color Threshold and Morphological Techniques.</i> IJECE 12(4), IAES.</span></li>
-        <li><span class="date">2022</span><span>R. Hasnat, A. A. Mamun, A. Musha, <b>A. Tahabilder</b>. <i>A Review on Heart Diseases Prediction Using Artificial Intelligence.</i> MIET 2022, Springer Nature.</span></li>
-        <li><span class="date">2021</span><span>A. Musha, A. A. Mamun, <b>A. Tahabilder</b>, B. Jahan, R. Sultana, M. Akter. <i>An Automated Coronavirus Disease Detection Approach Using a Deep Neural Network from X-ray Images.</i> CIPR 2021, Springer.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, <b>A. Tahabilder</b>, N. J. Prottasha, M. Abdur-Rakib, M. Moyez Uddin, P. Saha. <i>Bangla Topic Classification Using Supervised Learning.</i> CIPR 2021, Springer.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. Z. I. Sanjid, N. J. Prottasha, M. S. Uddin, M. A. Hossain, M. A. K. Jilani. <i>LSTM-ANN &amp; BiLSTM-ANN: Hybrid Deep Learning Models for Enhanced Classification Accuracy.</i> Procedia Computer Science 193, Elsevier.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, I. Hossen, <b>A. Tahabilder</b>, N. J. Prottasha, M. M. H. Sarker, N. Ahasan, M. I. Hoque. <i>SDSV: Angle Measurement for Supervised Classification.</i> Procedia Computer Science 189, Elsevier.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, I. Hossen, <b>A. Tahabilder</b>, N. J. Prottasha, K. Habib, Z. R. M. Azmi. <i>Support Directional Shifting Vector: A Direction Based Machine Learning Classifier.</i> Emerging Science Journal 5(5).</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, M. J. Uddin, <b>A. Tahabilder</b>, M. R. Amin, M. F. Shahriar, M. S. Islam. <i>BanglaLM: Data Mining Based Bangla Corpus for Language Model Research.</i> ICIRCA 2021, IEEE.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, M. J. Uddin, <b>A. Tahabilder</b>, N. J. Prottasha, M. Ahmed, K. R. Alam, T. Sultana. <i>BnVec: Towards the Development of Word Embedding for Bangla Language Processing.</i> IJET 10(2).</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, N. J. Prottasha, <b>A. Tahabilder</b>, K. Habib, M. Abdur-Rakib, M. S. Alam. <i>Predicting the Appropriate Mode of Childbirth Using Machine Learning Algorithm.</i> IJACSA 12(5).</span></li>
-        <li><span class="date">2021</span><span>A. Al Mamun, M. S. Hossain, P. P. Em, <b>A. Tahabilder</b>, R. Sultana, M. A. Islam. <i>Small Intestine Bleeding Detection Using Color Threshold and Morphological Operation in WCE Images.</i> IJECE 11(4), IAES.</span></li>
-        <li><span class="date">2021</span><span>M. Kowsher, A. Das, M. M. H. Sarker, <b>A. Tahabilder</b>, M. Z. I. Islam. <i>SeqVectorizer: Sequence Representation in Vector Space.</i> NISS 2021.</span></li>
-        <li><span class="date">2020</span><span><b>A. Tahabilder</b>, A. A. Mamun, N. Rahman, P. K. Ghosh. <i>Co-optimal PMU Placement for Complete Monitoring of Distributed Generations Installed System.</i> EPREC 2020, Springer, pp. 477–483.</span></li>
-        <li><span class="date">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. Z. I. Sanjid, N. J. Prottasha, M. M. H. Sarker. <i>Knowledge-base Optimization to Reduce the Response Time of Bangla Chatbot.</i> ICIEV &amp; icIVPR 2020, IEEE.</span></li>
-        <li><span class="date">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. M. H. Sarker, M. Z. I. Sanjid, N. J. Prottasha. <i>Lemmatization Algorithm Development for Bangla NLP.</i> ICIEV &amp; icIVPR 2020, IEEE.</span></li>
-        <li><span class="date">2020</span><span>P. K. Ghosh, S. Chatterjee, <b>A. Tahabilder</b>. <i>Graph Theory Based Optimal PMU Allocation Considering ZIB Effects.</i> Instrumentation Mesure Métrologie 19.</span></li>
-        <li><span class="date">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, S. A. Murad. <i>Impact-Learning: A Robust Machine Learning Algorithm.</i> ICCCM 2020, ACM.</span></li>
-        <li><span class="date">2020</span><span>A. Al Mamun, M. S. Hossain, M. E. Khallil, <b>A. Tahabilder</b>, T. K. Das, R. Islam. <i>Convenient Way to Detect Ulcer in Wireless Capsule Endoscopy Through Fuzzy Logic Technique.</i> IEEE TENSYMP 2020.</span></li>
-        <li><span class="date">2020</span><span><b>A. Tahabilder</b>, Y. Yan. <i>Building Kilobots In-House for Shape-Formation.</i> IEEE SoutheastCon 2020.</span></li>
-        <li><span class="date">2020</span><span>M. Kowsher, N. J. Prottasha, <b>A. Tahabilder</b>, M. B. Islam. <i>Machine Learning Based Recommendation Systems for the Mode of Childbirth.</i> ICONCS 2020, Springer.</span></li>
-        <li><span class="date">2020</span><span>M. S. Hossain, A. Al Mamun, T. Ghosh, M. G. Hasan, M. M. Hossain, et al. <i>Ulcer Detection in Wireless Capsule Endoscopy Using Locally Computed Features.</i> ICONCS 2020, Springer.</span></li>
-        <li><span class="date">2017</span><span><b>A. Tahabilder</b>, P. K. Ghosh, S. Chatterjee, N. Rahman. <i>Distribution System Monitoring by Using Micro-PMU in Graph-Theoretic Way.</i> ICAEE 2017, IEEE.</span></li>
-        <li><span class="date">2017</span><span>P. K. Ghosh, <b>A. Tahabilder</b>. <i>Optimal PMU Placement for Complete System Observability and Fault Observability Using Graph Theory.</i> iEECON 2017, IEEE.</span></li>
+        <li><span class="venue">2022</span><span>A. A. Mamun, P. P. Em, J. Hossen, <b>A. Tahabilder</b>, B. Jahan. <i>A Comprehensive Review on Lane Marking Detection Using Deep Neural Networks.</i> Sensors 22(19), MDPI.</span></li>
+        <li><span class="venue">2022</span><span>A. Musha, A. A. Mamun, <b>A. Tahabilder</b>, M. J. Hossen, B. Jahan, S. Ranjbari. <i>A Deep Learning Approach for COVID-19 and Pneumonia Detection from Chest X-ray Images.</i> IJECE 12(4).</span></li>
+        <li><span class="venue">2022</span><span>A. Al Mamun, P. P. Em, M. J. Hossen, <b>A. Tahabilder</b>, B. Jahan. <i>Efficient Lane Marking Detection Using Deep Learning Technique with Differential and Cross-Entropy Loss.</i> IJECE 12(4).</span></li>
+        <li><span class="venue">2022</span><span>A. Al Mamun, M. J. Hossen, <b>A. Tahabilder</b>, A. Musha, R. Hasnat, S. K. Saha. <i>Acute Lymphoblastic Leukemia Detection Approach Using Color Threshold and Morphological Techniques.</i> IJECE 12(4), IAES.</span></li>
+        <li><span class="venue">2022</span><span>R. Hasnat, A. A. Mamun, A. Musha, <b>A. Tahabilder</b>. <i>A Review on Heart Diseases Prediction Using Artificial Intelligence.</i> MIET 2022, Springer Nature.</span></li>
+        <li><span class="venue">2021</span><span>A. Musha, A. A. Mamun, <b>A. Tahabilder</b>, B. Jahan, R. Sultana, M. Akter. <i>An Automated Coronavirus Disease Detection Approach Using a Deep Neural Network from X-ray Images.</i> CIPR 2021, Springer.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, <b>A. Tahabilder</b>, N. J. Prottasha, M. Abdur-Rakib, M. Moyez Uddin, P. Saha. <i>Bangla Topic Classification Using Supervised Learning.</i> CIPR 2021, Springer.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. Z. I. Sanjid, N. J. Prottasha, M. S. Uddin, M. A. Hossain, M. A. K. Jilani. <i>LSTM-ANN &amp; BiLSTM-ANN: Hybrid Deep Learning Models for Enhanced Classification Accuracy.</i> Procedia Computer Science 193, Elsevier.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, I. Hossen, <b>A. Tahabilder</b>, N. J. Prottasha, M. M. H. Sarker, N. Ahasan, M. I. Hoque. <i>SDSV: Angle Measurement for Supervised Classification.</i> Procedia Computer Science 189, Elsevier.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, I. Hossen, <b>A. Tahabilder</b>, N. J. Prottasha, K. Habib, Z. R. M. Azmi. <i>Support Directional Shifting Vector: A Direction Based Machine Learning Classifier.</i> Emerging Science Journal 5(5).</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, M. J. Uddin, <b>A. Tahabilder</b>, M. R. Amin, M. F. Shahriar, M. S. Islam. <i>BanglaLM: Data Mining Based Bangla Corpus for Language Model Research.</i> ICIRCA 2021, IEEE.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, M. J. Uddin, <b>A. Tahabilder</b>, N. J. Prottasha, M. Ahmed, K. R. Alam, T. Sultana. <i>BnVec: Towards the Development of Word Embedding for Bangla Language Processing.</i> IJET 10(2).</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, N. J. Prottasha, <b>A. Tahabilder</b>, K. Habib, M. Abdur-Rakib, M. S. Alam. <i>Predicting the Appropriate Mode of Childbirth Using Machine Learning Algorithm.</i> IJACSA 12(5).</span></li>
+        <li><span class="venue">2021</span><span>A. Al Mamun, M. S. Hossain, P. P. Em, <b>A. Tahabilder</b>, R. Sultana, M. A. Islam. <i>Small Intestine Bleeding Detection Using Color Threshold and Morphological Operation in WCE Images.</i> IJECE 11(4), IAES.</span></li>
+        <li><span class="venue">2021</span><span>M. Kowsher, A. Das, M. M. H. Sarker, <b>A. Tahabilder</b>, M. Z. I. Islam. <i>SeqVectorizer: Sequence Representation in Vector Space.</i> NISS 2021.</span></li>
+        <li><span class="venue">2020</span><span><b>A. Tahabilder</b>, A. A. Mamun, N. Rahman, P. K. Ghosh. <i>Co-optimal PMU Placement for Complete Monitoring of Distributed Generations Installed System.</i> EPREC 2020, Springer, pp. 477–483.</span></li>
+        <li><span class="venue">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. Z. I. Sanjid, N. J. Prottasha, M. M. H. Sarker. <i>Knowledge-base Optimization to Reduce the Response Time of Bangla Chatbot.</i> ICIEV &amp; icIVPR 2020, IEEE.</span></li>
+        <li><span class="venue">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, M. M. H. Sarker, M. Z. I. Sanjid, N. J. Prottasha. <i>Lemmatization Algorithm Development for Bangla NLP.</i> ICIEV &amp; icIVPR 2020, IEEE.</span></li>
+        <li><span class="venue">2020</span><span>P. K. Ghosh, S. Chatterjee, <b>A. Tahabilder</b>. <i>Graph Theory Based Optimal PMU Allocation Considering ZIB Effects.</i> Instrumentation Mesure Métrologie 19.</span></li>
+        <li><span class="venue">2020</span><span>M. Kowsher, <b>A. Tahabilder</b>, S. A. Murad. <i>Impact-Learning: A Robust Machine Learning Algorithm.</i> ICCCM 2020, ACM.</span></li>
+        <li><span class="venue">2020</span><span>A. Al Mamun, M. S. Hossain, M. E. Khallil, <b>A. Tahabilder</b>, T. K. Das, R. Islam. <i>Convenient Way to Detect Ulcer in Wireless Capsule Endoscopy Through Fuzzy Logic Technique.</i> IEEE TENSYMP 2020.</span></li>
+        <li><span class="venue">2020</span><span><b>A. Tahabilder</b>, Y. Yan. <i>Building Kilobots In-House for Shape-Formation.</i> IEEE SoutheastCon 2020.</span></li>
+        <li><span class="venue">2020</span><span>M. Kowsher, N. J. Prottasha, <b>A. Tahabilder</b>, M. B. Islam. <i>Machine Learning Based Recommendation Systems for the Mode of Childbirth.</i> ICONCS 2020, Springer.</span></li>
+        <li><span class="venue">2020</span><span>M. S. Hossain, A. Al Mamun, T. Ghosh, M. G. Hasan, M. M. Hossain, et al. <i>Ulcer Detection in Wireless Capsule Endoscopy Using Locally Computed Features.</i> ICONCS 2020, Springer.</span></li>
+        <li><span class="venue">2017</span><span><b>A. Tahabilder</b>, P. K. Ghosh, S. Chatterjee, N. Rahman. <i>Distribution System Monitoring by Using Micro-PMU in Graph-Theoretic Way.</i> ICAEE 2017, IEEE.</span></li>
+        <li><span class="venue">2017</span><span>P. K. Ghosh, <b>A. Tahabilder</b>. <i>Optimal PMU Placement for Complete System Observability and Fault Observability Using Graph Theory.</i> iEECON 2017, IEEE.</span></li>
       </ol>
     </details>
   </section>
 
-  <section class="section" id="projects" aria-labelledby="projects-h">
-    <div class="section-head">
-      <h2 id="projects-h">Blockchain and network projects</h2>
-      <p>Contracts, wallets and protocols I've built to understand the systems I audit.</p>
-    </div>
-    <ul class="list">
-      <li><span class="date">2025–26</span><span class="name"><a href="github-projects/cryptohound.html">CryptoHound</a></span><span class="what">Detects wash trading and laundering on NEAR, and proves each detection with a zero-knowledge proof.</span><span class="go"><a class="live" href="https://cryptohound.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/CryptoHound">Code</a></span></li>
-      <li><span class="date">2025–26</span><span class="name"><a href="github-projects/enclaveml.html">EnclaveML</a></span><span class="what">Distributed ML inference in Rust; each GPU node's result comes with a zero-knowledge proof.</span><span class="go"><a href="https://github.com/atahabilder1/EnclaveML">Code</a></span></li>
-      <li><span class="date">2025–26</span><span class="name"><a href="github-projects/trinity-wallet.html">Trinity Wallet</a></span><span class="what">Ethereum wallet for desktop and mobile with encrypted key storage and stealth addresses (EIP-5564).</span><span class="go"><a class="live" href="https://trinity-wallet.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Trinity-wallet">Code</a></span></li>
-      <li><span class="date">2025</span><span class="name"><a href="github-projects/fortuna-lottery.html">Fortuna Lottery</a></span><span class="what">Provably fair lottery: Chainlink VRF picks the winner, Circom circuits keep players private.</span><span class="go"><a class="live" href="https://fortuna-lottery.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Fortuna-lottery">Code</a></span></li>
-      <li><span class="date">2025</span><span class="name"><a href="github-projects/deswift.html">DeSwift</a></span><span class="what">Interbank lending on Solana, modelled on SWIFT and the Fed Funds market.</span><span class="go"><a class="live" href="https://deswift.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/DeSwift">Code</a></span></li>
-      <li><span class="date">2024–26</span><span class="name"><a href="github-projects/royaltify.html">Royaltify</a></span><span class="what">NFT marketplace with on-chain royalties (ERC-721 + EIP-2981) and pull payments.</span><span class="go"><a class="live" href="https://royaltify.tahabilder.com/">Live</a><a href="https://github.com/atahabilder1/Royaltify">Code</a></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/4naly3er.html">4naly3er</a></span><span class="what">Enhanced static analysis for smart contract vulnerabilities.</span><span class="go"></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/awesome-smart-contract.html">Awesome Smart Contract Security</a></span><span class="what">A curated knowledge base for blockchain security.</span><span class="go"></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/flashx.html">FlashX</a></span><span class="what">Flash loan simulation on Aave V3.</span><span class="go"></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/yield-lock.html">YieldLock</a></span><span class="what">ERC-20 staking with rewards for long-term holders.</span><span class="go"></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/depegscope.html">DepegScope</a></span><span class="what">Framework for analysing how stablecoin depegs spread.</span><span class="go"></span></li>
-      <li><span class="date"></span><span class="name"><a href="github-projects/quic-protocol.html">QUIC Protocol Tutorial</a></span><span class="what">Educational simulation of QUIC connection migration.</span><span class="go"></span></li>
+  <section class="section" id="teaching" aria-labelledby="teaching-h">
+    <h2 id="teaching-h">Teaching and appointments</h2>
+    <ul class="dated">
+      <li><span class="date">Summer 2025</span><span><b>Instructor of record</b>, CSC 4710 Introduction to Database Management Systems, Wayne State</span></li>
+      <li><span class="date">2022</span><span><b>Instructor of record</b>, CSC 3020 Java Programming, Wayne State</span></li>
+      <li><span class="date">2021 – now</span><span><b>Graduate Teaching Assistant</b>, Wayne State: labs, grading and office hours for database systems and Java</span></li>
+      <li><span class="date">2020 – 2021</span><span><b>Graduate Research Assistant</b>, Stevens Institute of Technology: machine learning and data analysis research</span></li>
+      <li><span class="date">2018 – 2020</span><span><b>Graduate Teaching Assistant</b>, Western Carolina University</span></li>
     </ul>
-    <div class="list-foot"><p><a href="https://github.com/atahabilder1?tab=repositories">All repositories on GitHub</a></p></div>
   </section>
 
-  <section class="section" id="teaching" aria-labelledby="teaching-h">
-    <div class="section-head"><h2 id="teaching-h">Teaching and education</h2></div>
-    <div class="two">
-      <div>
-        <div class="sub"><h3>Teaching and research appointments</h3></div>
-        <ul class="rows">
-          <li><span class="date">Summer 2025</span><div><h3>Instructor of record <span class="where">Wayne State</span></h3><p>CSC 4710, Introduction to Database Management Systems.</p></div></li>
-          <li><span class="date">2022</span><div><h3>Instructor of record <span class="where">Wayne State</span></h3><p>CSC 3020, Java Programming (Spring/Summer).</p></div></li>
-          <li><span class="date">2021 – now</span><div><h3>Graduate Teaching Assistant <span class="where">Wayne State</span></h3><p>Labs, grading, and office hours for database systems and Java.</p></div></li>
-          <li><span class="date">2020 – 21</span><div><h3>Graduate Research Assistant <span class="where">Stevens Institute of Technology</span></h3><p>Machine learning and data analysis research, including experimental frameworks and co-authored papers.</p></div></li>
-          <li><span class="date">2018 – 20</span><div><h3>Graduate Teaching Assistant <span class="where">Western Carolina University</span></h3><p>Tutoring and grading for undergraduate technology and programming courses.</p></div></li>
-        </ul>
-      </div>
-      <div>
-        <div class="sub"><h3>Degrees</h3></div>
-        <ul class="rows">
-          <li><span class="date">2021 – now</span><div><h3>PhD, Computer Science</h3><p>Wayne State University, Detroit</p></div></li>
-          <li><span class="date">2021 – 24</span><div><h3>MS, Computer Science</h3><p>Wayne State University, Detroit. <a href="https://wayne.edu/registrar/cediploma/verification?cedid=25VP-8XhB-A0RP">Verify diploma</a></p></div></li>
-          <li><span class="date">2018 – 20</span><div><h3>MS, Technology</h3><p>Western Carolina University, North Carolina</p></div></li>
-          <li><span class="date">2012 – 16</span><div><h3>BSc, Electrical and Electronic Engineering</h3><p>Pabna University of Science and Technology, Bangladesh</p></div></li>
-        </ul>
-        <div class="notes">
-          <p><b>Honors</b><span><a href="https://iconcs.daffodilvarsity.edu.bd/BestPaperAward.pdf">Best Paper Award</a>, ICONCS 2020; <a href="https://engineering.wayne.edu/news/graduate-deans-list-for-fall-2024-65340">Graduate Dean's List</a>, Wayne State, Fall 2024</span></p>
-          <p><b>Certificates</b><span><a href="image/Blockchain.pdf">Blockchain Specialization</a> (University at Buffalo); <a href="image/Solidity-Mastery.pdf">Solidity Mastery</a>; <a href="image/Deep-Learning.pdf">Deep Learning</a> and <a href="image/Machine-Learning.pdf">Machine Learning</a> Specializations (DeepLearning.AI)</span></p>
+  <section class="section" id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education</h2>
+    <ul class="dated">
+      <li><span class="date">2021 – now</span><span><b>PhD, Computer Science</b>, Wayne State University</span></li>
+      <li><span class="date">2021 – 2024</span><span><b>MS, Computer Science</b>, Wayne State University <span class="refs"><a href="https://wayne.edu/registrar/cediploma/verification?cedid=25VP-8XhB-A0RP">Verify diploma</a></span></span></li>
+      <li><span class="date">2018 – 2020</span><span><b>MS, Technology</b>, Western Carolina University</span></li>
+      <li><span class="date">2012 – 2016</span><span><b>BSc, Electrical and Electronic Engineering</b>, Pabna University of Science and Technology, Bangladesh</span></li>
+    </ul>
+    <h3 class="sub">Honors and certificates</h3>
+    <ul class="dated">
+      <li><span class="date">2024</span><span><a href="https://engineering.wayne.edu/news/graduate-deans-list-for-fall-2024-65340">Graduate Dean's List</a>, Wayne State</span></li>
+      <li><span class="date">2020</span><span><a href="https://iconcs.daffodilvarsity.edu.bd/BestPaperAward.pdf">Best Paper Award</a>, ICONCS 2020</span></li>
+      <li><span class="date"></span><span>Certificates: <a href="image/Blockchain.pdf">Blockchain Specialization</a> (University at Buffalo), <a href="image/Solidity-Mastery.pdf">Solidity Mastery</a>, <a href="image/Deep-Learning.pdf">Deep Learning</a> and <a href="image/Machine-Learning.pdf">Machine Learning</a> Specializations (DeepLearning.AI)</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <p>If you're hiring for blockchain and smart contract security, agentic AI, or infrastructure security, I'd like to hear about it. Email is fastest: <a href="mailto:tahabilderanik@gmail.com">tahabilderanik@gmail.com</a>.</p>
+    <p class="meta">Room 3105, 5057 Woodward Ave, Detroit, MI 48202 · <a href="tel:+18282831045">+1 (828) 283-1045</a></p>
+    <details class="write">
+      <summary>Or send a message from here</summary>
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="8b693465-9719-473b-a416-4949b23c7827">
+        <input type="hidden" name="from_name" value="tahabilder.com">
+        <input type="hidden" name="subject" value="New message from tahabilder.com">
+        <div class="field-row">
+          <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
         </div>
-      </div>
-    </div>
+        <div><label for="f-message">Message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </details>
   </section>
 
 </main>
 
-<section class="contact-band" id="contact" aria-labelledby="contact-h">
-  <div class="wrap contact">
-    <div>
-      <h2 id="contact-h">Contact</h2>
-      <p class="contact-lede">If you're hiring for blockchain and smart contract security, agentic AI, or infrastructure security, I'd like to hear about it. Email is fastest.</p>
-      <ul class="contact-lines">
-        <li><span>Email</span><a href="mailto:tahabilderanik@gmail.com">tahabilderanik@gmail.com</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/tahabilder/">in/tahabilder</a></li>
-        <li><span>CV</span><a href="cv/Anik-Tahabilder-CV.pdf">Download (PDF)</a></li>
-        <li><span>GitHub</span><a href="https://github.com/atahabilder1">atahabilder1</a></li>
-        <li><span>Phone</span><a href="tel:+18282831045">+1 (828) 283-1045</a></li>
-        <li><span>Office</span>Room 3105, 5057 Woodward Ave, Detroit, MI 48202</li>
-      </ul>
-    </div>
-    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="8b693465-9719-473b-a416-4949b23c7827">
-      <input type="hidden" name="from_name" value="tahabilder.com">
-      <input type="hidden" name="subject" value="New message from tahabilder.com">
-      <div class="field-row">
-        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
-      </div>
-      <div><label for="f-message">Message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
-      <button class="btn" type="submit">Send message</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-</section>
-
 <footer class="site-foot">
   <div class="wrap">
     <span>© 2026 Anik Tahabilder. Last updated December 2026.</span>
-    <nav aria-label="Elsewhere">
-      <a href="https://orcid.org/0000-0002-9555-6727">ORCID</a>
-      <a href="https://www.researchgate.net/profile/Anik-Tahabilder">ResearchGate</a>
-      <a href="https://twitter.com/atahabilder1">Twitter</a>
-      <a href="/blog/">Blog</a>
-    </nav>
+    <span><a href="https://www.researchgate.net/profile/Anik-Tahabilder">ResearchGate</a> <a href="https://twitter.com/atahabilder1">Twitter</a> <a href="/blog/">Blog</a></span>
   </div>
 </footer>
 
@@ -408,6 +422,46 @@
       }
     });
   });
+
+  // Project search: filter projects by keyword; a topic tag searches for itself.
+  var q = document.getElementById('proj-q');
+  if (q) {
+    var items = Array.prototype.slice.call(document.querySelectorAll('#projects .plist > li'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('#projects .pgroup'));
+    var fStatus = document.querySelector('.finder-status'), clearBtn = document.querySelector('.clear-q'), none = document.querySelector('#projects .none');
+    var tags = Array.prototype.slice.call(document.querySelectorAll('#projects .tags button'));
+    var total = items.length, idle = fStatus.textContent;
+    var norm = function (t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9+#]+/g, ' ').trim() + ' '; };
+    items.forEach(function (li) { li._hay = norm((li.getAttribute('data-tags') || '') + ' ' + li.textContent); });
+    var apply = function () {
+      var raw = q.value.trim(), terms = norm(raw).trim().split(' ').filter(Boolean), shown = 0;
+      items.forEach(function (li) {
+        var hit = terms.every(function (t) { return li._hay.indexOf(' ' + t) !== -1; });
+        li.hidden = !hit; if (hit) shown++;
+      });
+      groups.forEach(function (g) { g.hidden = !g.querySelector('.plist > li:not([hidden])'); });
+      none.hidden = shown !== 0;
+      clearBtn.hidden = !raw;
+      fStatus.textContent = raw ? (shown === 1 ? '1 project matches' : shown + ' projects match') + ' \u201c' + raw + '\u201d.' : idle;
+      tags.forEach(function (b) { b.setAttribute('aria-pressed', raw && norm(b.textContent) === norm(raw) ? 'true' : 'false'); });
+      if (window.history.replaceState) {
+        var u = new URL(window.location.href);
+        if (raw) u.searchParams.set('q', raw); else u.searchParams.delete('q');
+        window.history.replaceState(null, '', u);
+      }
+    };
+    q.addEventListener('input', apply);
+    q.form.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
+    clearBtn.addEventListener('click', function () { q.value = ''; apply(); q.focus(); });
+    tags.forEach(function (b) {
+      b.addEventListener('click', function () {
+        q.value = b.getAttribute('aria-pressed') === 'true' ? '' : b.textContent; apply();
+        q.form.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      });
+    });
+    var initial = new URLSearchParams(window.location.search).get('q');
+    if (initial) { q.value = initial; apply(); } else tags.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+  }
 
   // Contact form: send without leaving the page
   var form = document.querySelector('.contact-form');
