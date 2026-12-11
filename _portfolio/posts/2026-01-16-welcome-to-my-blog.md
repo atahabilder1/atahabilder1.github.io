@@ -31,6 +31,6 @@ My current research focuses on developing an AI-powered Smart Contract Audit Too
 Feel free to reach out via:
 - Email: tahabilderanik@gmail.com
 - Twitter: [@atahabilder1](https://twitter.com/atahabilder1)
-- LinkedIn: [linkedin.com/in/tahabilder](https://linkedin.com/in/tahabilder)
+- LinkedIn: [linkedin.com/in/atahabilder1](https://linkedin.com/in/atahabilder1)
 
 Stay tuned for more posts!

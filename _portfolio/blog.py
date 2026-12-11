@@ -80,7 +80,7 @@ def page(title, description, canonical, main, theme_button):
 <main id="main">
 {main}
 </main>
-<footer><div class="wrap foot"><p>© {date.today().year} Anik Tahabilder</p><div><a href="/">Home</a><a href="https://github.com/atahabilder1">GitHub</a><a href="https://www.linkedin.com/in/tahabilder/">LinkedIn</a><a href="mailto:tahabilderanik@gmail.com">Email</a><a href="#top">Back to top ↑</a></div></div></footer>
+<footer><div class="wrap foot"><p>© {date.today().year} Anik Tahabilder</p><div><a href="/">Home</a><a href="https://github.com/atahabilder1">GitHub</a><a href="https://www.linkedin.com/in/atahabilder1/">LinkedIn</a><a href="mailto:tahabilderanik@gmail.com">Email</a><a href="#top">Back to top ↑</a></div></div></footer>
 </body>
 </html>
 '''

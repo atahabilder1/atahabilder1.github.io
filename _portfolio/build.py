@@ -11,7 +11,7 @@ data = json.loads((SOURCE / "content.json").read_text())
 
 PROFILE_LINKS = {
     "GitHub": "https://github.com/atahabilder1",
-    "LinkedIn": "https://www.linkedin.com/in/tahabilder/",
+    "LinkedIn": "https://www.linkedin.com/in/atahabilder1/",
     "X": "https://x.com/atahabilder1",
     "Google Scholar": "https://scholar.google.com/citations?user=RzSbIO4AAAAJ",
     "ResearchGate": "https://www.researchgate.net/profile/Anik-Tahabilder",
