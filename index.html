@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" href="image/favicon.png">
   <link rel="apple-touch-icon" href="image/favicon.png">
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/home.css?v=4">
+  <link rel="stylesheet" href="css/home.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -75,9 +75,8 @@
   </div>
 </header>
 
-<main id="main" class="wrap">
-
-  <section class="intro" aria-labelledby="name">
+<div class="page wrap">
+  <aside class="side" aria-labelledby="name">
     <img class="portrait" src="image/anik_photo.jpg" width="800" height="800" alt="Portrait of Anik Tahabilder">
     <div class="ident">
       <h1 id="name">Anik Tahabilder</h1>
@@ -94,7 +93,9 @@
         <a href="https://orcid.org/0000-0002-9555-6727">ORCID</a>
       </p>
     </div>
-  </section>
+  </aside>
+
+<main id="main">
 
   <section class="about" aria-label="About">
     <p>I build AI agents and point them at hard problems, mostly finding bugs in smart contracts before someone else does.</p>
@@ -375,6 +376,7 @@
   </section>
 
 </main>
+</div>
 
 <footer class="site-foot">
   <div class="wrap">
@@ -386,7 +388,8 @@
 <script>
 (function () {
   var head = document.querySelector('.site-head');
-  var onScroll = function () { head.classList.toggle('scrolled', window.scrollY > 8); };
+  var nameEl = document.getElementById('name');
+  var onScroll = function () { head.classList.toggle('scrolled', window.scrollY > 8); head.classList.toggle('show-name', nameEl.getBoundingClientRect().bottom < 60); };
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
   var toggle = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
